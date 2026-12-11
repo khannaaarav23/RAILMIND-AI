@@ -1,0 +1,1 @@
+"""RAILMIND AI application package."""
