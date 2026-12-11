@@ -55,4 +55,4 @@ npm run build
 
 ## Release status
 
-The dashboard and setup documentation are in place, and local Python and frontend checks pass. The repository has not been committed or published from this phase. A clean-clone run and final screenshot selection remain review items before a public release.
+The initial local commit is in place, the dashboard and setup documentation are complete, and local Python and frontend checks pass. Nothing has been pushed to GitHub. A clean-clone run and final screenshot selection remain review items before a public release.
