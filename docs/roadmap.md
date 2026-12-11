@@ -75,7 +75,7 @@ Work proceeds in small phases. Each phase has a reviewable result and a verifica
 - [x] Python tests, Ruff, Python compilation, and the frontend production build pass.
 - [x] `.env`, local environments, frontend dependencies, and generated build files are excluded by `.gitignore`.
 - [x] Initial local commit created; staged paths excluded `.env` and generated frontend files, and the staged whitespace check passed.
-- [ ] Review the project from a clean clone after the initial project commit.
+- [x] Verify a fresh local clone: dependency setup, 23 tests, Ruff, Python compilation, `npm ci`, and the frontend production build pass.
 - [ ] Capture and add final portfolio screenshots after choosing which views to publish.
 - [ ] Review staged files and repository history before any public GitHub release.
 

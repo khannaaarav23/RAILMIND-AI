@@ -53,6 +53,10 @@ npm run build
 - `.gitignore` excludes `.env`, virtual environments, `node_modules`, frontend build output, generated data, and model weights.
 - Before publishing, inspect the staged changes and Git history for secrets and restricted data. Add only screenshots that show the synthetic demo and do not expose credentials or private information.
 
+## Clean-checkout verification
+
+A fresh local clone was created after the initial commit. Python dependency setup completed, all 23 tests passed, Ruff passed, and Python compilation completed. The frontend installed from `package-lock.json` with `npm ci` and `npm run build` passed. The frontend install reported zero known vulnerabilities.
+
 ## Release status
 
-The initial local commit is in place, the dashboard and setup documentation are complete, and local Python and frontend checks pass. Nothing has been pushed to GitHub. A clean-clone run and final screenshot selection remain review items before a public release.
+The initial local commits are in place, the dashboard and setup documentation are complete, and clean-checkout verification passed. Nothing has been pushed to GitHub. Final screenshot selection and any public GitHub release remain pending the user's choice.
