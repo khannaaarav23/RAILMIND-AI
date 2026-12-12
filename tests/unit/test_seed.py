@@ -12,23 +12,22 @@ def test_seed_is_repeatable(sqlite_engine) -> None:
         first = seed_demo_data(session)
         second = seed_demo_data(session)
 
-        assert first == second == SeedSummary(stations=4, track_segments=3, train_services=2)
-        assert session.scalar(select(func.count()).select_from(Station)) == 4
-        assert session.scalar(select(func.count()).select_from(TrackSegment)) == 3
-        assert session.scalar(select(func.count()).select_from(TrainService)) == 2
+        assert first == second == SeedSummary(stations=59, track_segments=103, train_services=24)
+        assert session.scalar(select(func.count()).select_from(Station)) == 59
+        assert session.scalar(select(func.count()).select_from(TrackSegment)) == 103
+        assert session.scalar(select(func.count()).select_from(TrainService)) == 24
 
 
-def test_seed_uses_only_synthetic_corridor_names(sqlite_engine) -> None:
+def test_seed_uses_public_station_names_and_real_timetable_identity(sqlite_engine) -> None:
     with Session(sqlite_engine) as session:
         seed_demo_data(session)
-        names = session.scalars(select(Station.name).order_by(Station.code)).all()
+        names = session.scalars(select(Station.name).order_by(Station.corridor_order)).all()
 
-    assert names == [
-        "Demo Junction A",
-        "Demo Junction B",
-        "Demo Junction C",
-        "Demo Junction D",
-    ]
+    assert "Hazrat Nizamuddin" in names
+    assert "Agra Cantt." in names
+    assert "Rani Kamalapati" in names
+    assert len(names) == 59
+
 
 def test_segment_rejects_a_station_loop(sqlite_engine) -> None:
     with Session(sqlite_engine) as session:
@@ -36,8 +35,8 @@ def test_segment_rejects_a_station_loop(sqlite_engine) -> None:
         session.add(
             TrackSegment(
                 code="SEG-INVALID",
-                from_station_code="DM-A",
-                to_station_code="DM-A",
+                from_station_code="NZM",
+                to_station_code="NZM",
                 distance_km=1,
                 max_speed_kph=40,
                 track_count=1,

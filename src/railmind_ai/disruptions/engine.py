@@ -40,12 +40,12 @@ class DisruptionScenario:
 
 DEMO_DISRUPTION_SCENARIOS = (
     DisruptionScenario(
-        name="20-minute departure delay to SVC-001",
-        departure_delays_minutes=(("SVC-001", 20),),
+        name="20-minute modeled departure delay to train 20171",
+        departure_delays_minutes=(("20171", 20),),
     ),
     DisruptionScenario(
-        name="Block SEG-A-B",
-        blocked_segment_codes=("SEG-A-B",),
+        name="Modeled closure of SEG-RKMP-VGLJ",
+        blocked_segment_codes=("SEG-RKMP-VGLJ",),
     ),
 )
 

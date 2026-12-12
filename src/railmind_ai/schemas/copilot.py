@@ -15,6 +15,10 @@ class CopilotDemoResponse(BaseModel):
         "punctuality",
         "delay_propagation",
         "segment_closure",
+        "station_details",
+        "train_details",
+        "network_overview",
+        "data_provenance",
         "unsupported",
     ]
     answer: str

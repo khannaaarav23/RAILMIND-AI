@@ -73,8 +73,10 @@ def summarize_simulation(result: SimulationResult) -> SimulationMetrics:
     else:
         deviations = frame["schedule_deviation_minutes"].to_numpy(dtype=np.float64)
         statuses = np.select(
-            [deviations < -PUNCTUALITY_TOLERANCE_MINUTES,
-             deviations > PUNCTUALITY_TOLERANCE_MINUTES],
+            [
+                deviations < -PUNCTUALITY_TOLERANCE_MINUTES,
+                deviations > PUNCTUALITY_TOLERANCE_MINUTES,
+            ],
             ["early", "late"],
             default="on_time",
         )
@@ -83,9 +85,7 @@ def summarize_simulation(result: SimulationResult) -> SimulationMetrics:
             ServiceMetric(
                 train_code=str(row.train_code),
                 running_minutes=round(float(row.running_minutes), 2),
-                schedule_deviation_minutes=round(
-                    float(row.schedule_deviation_minutes), 2
-                ),
+                schedule_deviation_minutes=round(float(row.schedule_deviation_minutes), 2),
                 punctuality_status=row.punctuality_status,
             )
             for row in frame.itertuples(index=False)

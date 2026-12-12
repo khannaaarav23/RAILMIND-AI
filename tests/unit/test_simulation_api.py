@@ -32,13 +32,8 @@ def test_demo_simulation_endpoint_returns_repeatable_timeline(sqlite_engine) -> 
     assert first.status_code == 200
     assert first.json() == second.json()
     payload = first.json()
-    assert len(payload["services"]) == 2
-    assert len(payload["events"]) == 14
-    assert payload["services"][0]["route_station_codes"] == [
-        "DM-A",
-        "DM-B",
-        "DM-C",
-        "DM-D",
-    ]
+    assert len(payload["services"]) == 24
+    assert len(payload["events"]) > 100
+    assert any(service["train_code"] == "20171" for service in payload["services"])
     assert payload["events"][0]["event_type"] == "departure"
     assert payload["events"][-1]["event_type"] == "arrival"

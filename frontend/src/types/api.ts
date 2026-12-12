@@ -1,6 +1,12 @@
 export interface StationResponse {
   code: string;
   name: string;
+  corridor_order: number;
+  state: string | null;
+  zone: string | null;
+  latitude: number | null;
+  longitude: number | null;
+  former_codes: string[];
 }
 
 export interface TrackSegmentResponse {
@@ -15,17 +21,88 @@ export interface TrackSegmentResponse {
 
 export interface TrainServiceResponse {
   code: string;
+  name: string;
+  service_type: string;
+  full_origin_name: string;
+  full_destination_name: string;
+  is_partial_route: boolean;
+  schedule_source: string;
+  schedule_as_of: string;
   origin_station_code: string;
   destination_station_code: string;
   scheduled_departure_minute: number;
   scheduled_arrival_minute: number;
   is_active: boolean;
+  stops: TrainStopResponse[];
+}
+
+export interface TrainStopResponse {
+  sequence: number;
+  station_code: string;
+  arrival_minute: number | null;
+  departure_minute: number | null;
+  cumulative_distance_km: number;
 }
 
 export interface NetworkResponse {
   stations: StationResponse[];
   track_segments: TrackSegmentResponse[];
   train_services: TrainServiceResponse[];
+  catalog: NationalCatalogSummaryResponse;
+}
+
+export interface NationalCatalogSummaryResponse {
+  snapshot_as_of: string | null;
+  station_count: number;
+  model_link_count: number;
+  train_schedule_count: number;
+  timetable_stop_count: number;
+  simulation_service_count: number;
+  dataset_source: string;
+  license: string;
+  data_note: string;
+  model_note: string;
+}
+
+export interface CatalogTrainItemResponse {
+  code: string;
+  name: string;
+  service_type: string;
+  full_origin_name: string;
+  full_destination_name: string;
+  origin_station_code: string;
+  destination_station_code: string;
+  scheduled_departure_minute: number;
+  scheduled_arrival_minute: number;
+  schedule_as_of: string;
+  is_partial_route: boolean;
+  stop_count: number;
+  is_simulation_example: boolean;
+}
+
+export interface CatalogTrainPageResponse {
+  items: CatalogTrainItemResponse[];
+  total: number;
+  offset: number;
+  limit: number;
+}
+
+export interface StationServiceStopResponse {
+  code: string;
+  name: string;
+  service_type: string;
+  arrival_minute: number | null;
+  departure_minute: number | null;
+}
+
+export interface StationCatalogDetailResponse {
+  station: StationResponse;
+  model_link_count: number;
+  service_count: number;
+  service_offset: number;
+  service_limit: number;
+  model_links: TrackSegmentResponse[];
+  scheduled_services: StationServiceStopResponse[];
 }
 
 export type SimulationEventType =
@@ -97,6 +174,12 @@ export interface DisruptionScenarioResponse {
 
 export interface DisruptionDemoResponse {
   scenarios: DisruptionScenarioResponse[];
+}
+
+export interface DisruptionRunRequest {
+  name: string;
+  departure_delays_minutes: Record<string, number>;
+  blocked_segment_codes: string[];
 }
 
 export interface BoundingBoxResponse {
@@ -174,7 +257,7 @@ export interface ScenarioAnalyticsResponse {
 }
 
 export interface AnalyticsDemoResponse {
-  data_scope: "synthetic";
+  data_scope: "public_timetable_and_simulated_results";
   baseline: SimulationMetricsResponse;
   disruption_scenarios: ScenarioAnalyticsResponse[];
   limitations: string[];
@@ -185,6 +268,10 @@ export type CopilotIntent =
   | "punctuality"
   | "delay_propagation"
   | "segment_closure"
+  | "station_details"
+  | "train_details"
+  | "network_overview"
+  | "data_provenance"
   | "unsupported";
 
 export interface CopilotDemoResponse {
@@ -195,4 +282,28 @@ export interface CopilotDemoResponse {
   evidence: string[];
   data_scope: string;
   limitations: string[];
+}
+
+export type UserRole = "viewer" | "admin";
+
+export interface UserResponse {
+  id: number;
+  email: string;
+  display_name: string;
+  role: UserRole;
+  is_active: boolean;
+  created_at: string;
+}
+
+export interface LoginResponse {
+  access_token: string;
+  token_type: "bearer";
+  expires_in_seconds: number;
+  user: UserResponse;
+}
+
+export interface SignupRequest {
+  display_name: string;
+  email: string;
+  password: string;
 }

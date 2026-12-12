@@ -11,6 +11,7 @@ from railmind_ai.analytics.metrics import (
     summarize_simulation,
 )
 from railmind_ai.api.simulation_inputs import load_simulation_inputs
+from railmind_ai.auth.security import get_current_user
 from railmind_ai.persistence.database import get_session
 from railmind_ai.schemas.analytics import (
     AnalyticsDemoResponse,
@@ -23,11 +24,17 @@ from railmind_ai.schemas.analytics import (
 from railmind_ai.schemas.disruptions import ServiceImpactResponse
 from railmind_ai.simulation.engine import SimulationResult
 
-router = APIRouter(prefix="/api/v1", tags=["analytics"])
+router = APIRouter(prefix="/api/v1", tags=["analytics"], dependencies=[Depends(get_current_user)])
 
 ANALYTICS_LIMITATIONS = [
-    "Metrics describe only the seeded synthetic timetable and fixed demo scenarios.",
-    "A schedule deviation within plus or minus five minutes is classified as on time.",
+    (
+        "Schedule comparisons use static public timetable snapshots without verified "
+        "record-level validity dates (packaged 10 Sep 2026 / 11 Dec 2026); this is not live status."
+    ),
+    (
+        "A schedule deviation within plus or minus five minutes is classified as on time "
+        "for this project."
+    ),
     "The simulation omits real railway operating, signalling, dwell, and safety constraints.",
 ]
 

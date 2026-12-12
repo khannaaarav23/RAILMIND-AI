@@ -29,6 +29,7 @@ outputs/
 *.log
 
 # Data samples and model weights: add only small, license-cleared fixtures intentionally
+data/.public-source-cache/
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*

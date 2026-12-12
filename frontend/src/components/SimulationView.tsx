@@ -1,13 +1,14 @@
 import { useState } from "react";
 
-import type { SimulationResponse } from "../types/api";
-import { formatLabel, formatMinuteOfDay, formatSignedMinutes } from "../utils/format";
+import type { NetworkResponse, SimulationResponse } from "../types/api";
+import { formatLabel, formatScheduleMinute, formatRoute, formatRouteSummary, formatSignedMinutes, formatTrain } from "../utils/format";
 
 interface SimulationViewProps {
   simulation: SimulationResponse;
+  network: NetworkResponse;
 }
 
-export function SimulationView({ simulation }: SimulationViewProps) {
+export function SimulationView({ simulation, network }: SimulationViewProps) {
   const [trainFilter, setTrainFilter] = useState<string>("ALL");
 
   const trainCodes = Array.from(new Set(simulation.services.map((s) => s.train_code)));
@@ -28,6 +29,9 @@ export function SimulationView({ simulation }: SimulationViewProps) {
           </div>
           <span className="badge badge-synthetic">Educational Simulation</span>
         </div>
+        <p className="viewer-note">
+          Scheduled columns use a static public timetable snapshot. “Simulated” columns are model output and do not show live train positions or running status.
+        </p>
 
         <div className="table-wrap">
           <table>
@@ -35,8 +39,6 @@ export function SimulationView({ simulation }: SimulationViewProps) {
               <tr>
                 <th>Service</th>
                 <th>Route</th>
-                <th>Sched. Dep</th>
-                <th>Sim. Dep</th>
                 <th>Sched. Arr</th>
                 <th>Sim. Arr</th>
                 <th>Running</th>
@@ -47,13 +49,14 @@ export function SimulationView({ simulation }: SimulationViewProps) {
               {simulation.services.map((run) => (
                 <tr key={run.train_code}>
                   <td>
-                    <code>{run.train_code}</code>
+                    <span className="train-label"><code>{run.train_code}</code><small>{network.train_services.find((service) => service.code === run.train_code)?.name ?? run.train_code}</small></span>
                   </td>
-                  <td>{run.route_station_codes.join(" → ")}</td>
-                  <td>{formatMinuteOfDay(run.scheduled_departure_minute)}</td>
-                  <td>{formatMinuteOfDay(run.simulated_departure_minute)}</td>
-                  <td>{formatMinuteOfDay(run.scheduled_arrival_minute)}</td>
-                  <td>{formatMinuteOfDay(run.simulated_arrival_minute)}</td>
+                  <td>
+                    <span>{formatRouteSummary(run.route_station_codes, network.stations)}</span>
+                    <details className="route-details"><summary>{run.route_station_codes.length} stops · full route</summary><p>{formatRoute(run.route_station_codes, network.stations)}</p></details>
+                  </td>
+                  <td>{formatScheduleMinute(run.scheduled_arrival_minute)}</td>
+                  <td>{formatScheduleMinute(run.simulated_arrival_minute)}</td>
                   <td>{run.running_minutes.toFixed(2)} min</td>
                   <td>
                     <span
@@ -91,13 +94,15 @@ export function SimulationView({ simulation }: SimulationViewProps) {
               <option value="ALL">All services ({simulation.events.length})</option>
               {trainCodes.map((code) => (
                 <option key={code} value={code}>
-                  {code}
+                  {formatTrain(code, network.train_services)}
                 </option>
               ))}
             </select>
           </div>
         </div>
 
+        <details className="trace-details">
+          <summary>Open event-by-event timeline ({visibleEvents.length})</summary>
         <div className="table-wrap">
           <table>
             <thead>
@@ -116,7 +121,7 @@ export function SimulationView({ simulation }: SimulationViewProps) {
                   : (ev.station_code ?? "—");
                 return (
                   <tr key={`${ev.train_code}-${ev.time_minute}-${ev.event_type}-${index}`}>
-                    <td>{formatMinuteOfDay(ev.time_minute)}</td>
+                    <td>{formatScheduleMinute(ev.time_minute)}</td>
                     <td>
                       <code>{ev.train_code}</code>
                     </td>
@@ -131,6 +136,7 @@ export function SimulationView({ simulation }: SimulationViewProps) {
             </tbody>
           </table>
         </div>
+        </details>
       </section>
 
       <section className="card card-muted">

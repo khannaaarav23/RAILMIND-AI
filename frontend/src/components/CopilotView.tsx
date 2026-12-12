@@ -5,9 +5,13 @@ import type { CopilotDemoResponse } from "../types/api";
 import { formatLabel } from "../utils/format";
 
 const PRESET_QUESTIONS = [
-  "How did the delay to SVC-001 propagate?",
-  "What happens if SEG-A-B is blocked?",
-  "How many services are in the baseline?",
+  "How did the modeled delay to train 20171 affect train 20172?",
+  "Tell me about train 11058",
+  "What trains stop at Agra Cantt.?",
+  "Show Gwalior Junction station details",
+  "How many stations and trains are in this network?",
+  "What are the timetable snapshot dates and sources?",
+  "What happens if SEG-RKMP-VGLJ is blocked?",
   "Which service is most delayed?",
   "What is the weather today?",
 ];
@@ -53,8 +57,9 @@ export function CopilotView() {
           <div>
             <h2>Bounded Read-Only Copilot</h2>
             <p className="card-subtitle">
-              Queries <code>GET /api/v1/copilot/demo?question=...</code>. Rule-based matching over
-              approved synthetic run summaries only — no external LLM or database writes.
+              Ask about public station and service records, timetable provenance, or modeled
+              simulation outcomes. Answers use bounded rule matching with evidence; no external
+              LLM, arbitrary database query, or live railway feed is used.
             </p>
           </div>
           <span className="badge badge-synthetic">Read-Only Prototype</span>
@@ -62,7 +67,7 @@ export function CopilotView() {
 
         <form className="copilot-form" onSubmit={handleSubmit}>
           <label className="sr-only" htmlFor="copilot-question-input">
-            Ask a bounded question about the synthetic simulation
+            Ask about a public timetable station, train, or modeled simulation
           </label>
           <input
             id="copilot-question-input"
@@ -70,7 +75,7 @@ export function CopilotView() {
             value={question}
             minLength={3}
             maxLength={200}
-            placeholder="Ask about service counts, baseline punctuality, SVC-001 delay, or SEG-A-B closure..."
+            placeholder="Try a station name/code, train number, source question, or what-if scenario..."
             onChange={(e) => setQuestion(e.target.value)}
           />
           <button type="submit" className="btn-primary" disabled={loading}>

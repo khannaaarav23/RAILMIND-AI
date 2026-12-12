@@ -62,9 +62,11 @@ class ScenarioAnalyticsResponse(BaseModel):
 
 
 class AnalyticsDemoResponse(BaseModel):
-    """Analytics over the fixed, synthetic corridor demo only."""
+    """Analytics over the public timetable snapshot and modeled results."""
 
-    data_scope: Literal["synthetic"] = "synthetic"
+    data_scope: Literal["public_timetable_and_simulated_results"] = (
+        "public_timetable_and_simulated_results"
+    )
     baseline: SimulationMetricsResponse
     disruption_scenarios: list[ScenarioAnalyticsResponse]
     limitations: list[str]

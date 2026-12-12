@@ -2,15 +2,15 @@
 
 ## Project summary
 
-RAILMIND AI is a read-only railway operations showcase backed by a fictional synthetic corridor. It demonstrates graph-based routing, deterministic train movement, disruption comparisons, synthetic image inspection metadata, dashboard-ready analytics, and a bounded copilot with evidence.
+RAILMIND AI is a personal railway timetable and simulation showcase. It combines a dated public timetable snapshot with deterministic train movement, temporary what-if comparisons, synthetic image inspection metadata, analytics, and a bounded copilot with evidence.
 
 It is an educational project. It is not connected to CRIS or live railway systems and must not be used for dispatch, signalling, maintenance, or safety decisions.
 
 ## Five-minute demo walkthrough
 
-1. **Corridor & Network:** Show four fictional stations, three track segments, their track counts, distances, and the two seeded services.
+1. **Corridor & Network:** Show the five public route stations and the scheduled stop tables for services 20171/20172; explain which link values are model assumptions.
 2. **Simulation:** Compare scheduled and simulated times, then show a service's event timeline and documented simplifications.
-3. **Disruptions:** Select the 20-minute SVC-001 delay and explain the modeled 7.44-minute arrival change for SVC-002. Then show the SEG-A-B closure impact.
+3. **Disruptions:** Show the direct modeled 20-minute delay for 20171, why 20172 is unaffected in this simplified schedule, and the closure impact.
 4. **Synthetic Inspection:** Show both generated samples, provenance, heuristic output, and limitations. Explain that the API returns metadata and a bounding box rather than a real track photograph.
 5. **Analytics:** Show baseline service/event counts, schedule deviation, event counts, and disruption aggregates.
 6. **Copilot:** Ask a supported question, inspect its evidence, then try an unsupported question to show the constrained response.
@@ -47,7 +47,7 @@ npm run build
 
 ## Data and repository review
 
-- The corridor, timetable, disruption scenarios, and inspection patterns in the demo are synthetic.
+- Station/service names and scheduled times are a dated public snapshot. Track parameters, disruption outcomes, and inspection samples are modeled or synthetic.
 - Do not add CRIS code, documents, screenshots, data, credentials, or internal system details.
 - `.env` is local-only. The example configuration contains placeholders and must not contain real credentials.
 - `.gitignore` excludes `.env`, virtual environments, `node_modules`, frontend build output, generated data, and model weights.

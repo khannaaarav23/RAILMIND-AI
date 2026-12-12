@@ -30,7 +30,17 @@ def test_network_endpoint_returns_seeded_corridor(sqlite_engine) -> None:
 
     assert response.status_code == 200
     payload = response.json()
-    assert len(payload["stations"]) == 4
-    assert len(payload["track_segments"]) == 3
-    assert len(payload["train_services"]) == 2
-    assert payload["stations"][0]["code"] == "DM-A"
+    assert len(payload["stations"]) == 59
+    assert len(payload["track_segments"]) == 103
+    assert len(payload["train_services"]) == 24
+    assert any(
+        station["code"] == "NZM" and station["latitude"] is not None
+        for station in payload["stations"]
+    )
+    vande_bharat = next(
+        service for service in payload["train_services"] if service["code"] == "20171"
+    )
+    assert vande_bharat["service_type"] == "Vande Bharat"
+    assert vande_bharat["full_origin_name"] == "Rani Kamalapati"
+    assert len(vande_bharat["stops"]) == 5
+    assert vande_bharat["schedule_as_of"] == "2026-12-11"

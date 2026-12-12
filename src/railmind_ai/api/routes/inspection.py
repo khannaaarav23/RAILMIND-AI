@@ -1,7 +1,8 @@
 """Read-only synthetic track-image inspection demonstration."""
 
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends
 
+from railmind_ai.auth.security import get_current_user
 from railmind_ai.inspection.synthetic import (
     INSPECTION_LIMITATIONS,
     run_synthetic_inspection_demo,
@@ -11,7 +12,7 @@ from railmind_ai.schemas.inspection import (
     InspectionSampleResponse,
 )
 
-router = APIRouter(prefix="/api/v1", tags=["inspection"])
+router = APIRouter(prefix="/api/v1", tags=["inspection"], dependencies=[Depends(get_current_user)])
 
 
 @router.get("/inspection/demo", response_model=InspectionDemoResponse)

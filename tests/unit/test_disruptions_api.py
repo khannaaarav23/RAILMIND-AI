@@ -32,16 +32,15 @@ def test_disruption_demo_endpoint_compares_delay_and_block_scenarios(sqlite_engi
     payload = response.json()
     assert len(payload["scenarios"]) == 2
 
-    delay_impacts = {
-        impact["train_code"]: impact
-        for impact in payload["scenarios"][0]["impacts"]
-    }
-    assert delay_impacts["SVC-002"]["impact_type"] == "propagated_delay"
-    assert delay_impacts["SVC-002"]["arrival_change_minutes"] == 7.44
+    delay_impacts = {impact["train_code"]: impact for impact in payload["scenarios"][0]["impacts"]}
+    assert delay_impacts["20171"]["impact_type"] == "direct_delay"
+    assert delay_impacts["20171"]["arrival_change_minutes"] == 20
+    assert len(delay_impacts) == 24
+    assert (
+        sum(impact["impact_type"] == "propagated_delay" for impact in delay_impacts.values()) >= 1
+    )
 
-    block_impacts = {
-        impact["train_code"]: impact
-        for impact in payload["scenarios"][1]["impacts"]
-    }
-    assert block_impacts["SVC-001"]["status"] == "cancelled"
-    assert block_impacts["SVC-002"]["status"] == "completed"
+    block_impacts = {impact["train_code"]: impact for impact in payload["scenarios"][1]["impacts"]}
+    assert len(block_impacts) == 24
+    assert block_impacts["20171"]["status"] == "cancelled"
+    assert block_impacts["20172"]["status"] == "cancelled"

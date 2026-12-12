@@ -2,8 +2,9 @@
 
 from functools import lru_cache
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from sqlalchemy.engine import URL
+from sqlalchemy.engine import URL, make_url
 
 
 class Settings(BaseSettings):
@@ -16,9 +17,17 @@ class Settings(BaseSettings):
     db_name: str = "railmind"
     db_user: str = "railmind"
     db_password: str = ""
+    database_url_override: str | None = Field(default=None, validation_alias="DATABASE_URL")
+    auth_secret_key: str = ""
+    auth_token_expire_minutes: int = 480
 
     @property
     def database_url(self) -> URL:
+        if self.database_url_override:
+            url = make_url(self.database_url_override)
+            if url.drivername == "postgresql":
+                url = url.set(drivername="postgresql+psycopg")
+            return url
         return URL.create(
             "mysql+mysqlconnector",
             username=self.db_user,

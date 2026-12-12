@@ -2,7 +2,7 @@
 
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from railmind_ai.schemas.simulation import SimulationResponse
 
@@ -46,3 +46,28 @@ class DisruptionDemoResponse(BaseModel):
     """The built-in delay-propagation and segment-closure demonstrations."""
 
     scenarios: list[DisruptionScenarioResponse]
+
+
+class DisruptionRunRequest(BaseModel):
+    """Bounded administrator input for a one-off local what-if run."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    name: str = Field(min_length=3, max_length=80)
+    departure_delays_minutes: dict[str, int] = Field(default_factory=dict, max_length=2)
+    blocked_segment_codes: list[str] = Field(default_factory=list, max_length=4)
+
+    @field_validator("name")
+    @classmethod
+    def validate_name(cls, value: str) -> str:
+        cleaned = value.strip()
+        if len(cleaned) < 3:
+            raise ValueError("Scenario name must contain at least three non-space characters.")
+        return cleaned
+
+    @field_validator("blocked_segment_codes")
+    @classmethod
+    def validate_unique_segments(cls, value: list[str]) -> list[str]:
+        if len(value) != len(set(value)):
+            raise ValueError("Blocked segment codes must be unique.")
+        return value

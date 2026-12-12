@@ -1,0 +1,4874 @@
+{
+  "snapshot": {
+    "name": "RAILMIND AI North–Central India corridor study snapshot",
+    "dataset": "DataMeet datameet/railways",
+    "license": "CC0 1.0 Universal (public domain dedication)",
+    "snapshot_as_of": "2026-09-10",
+    "dataset_source": "https://github.com/datameet/railways",
+    "snapshot_copy_reference": "https://tools.kaiross.in/tools/train-between-stations",
+    "note": "Static published timetable snapshot. Data freshness may vary; not live status. 20171/20172 are separately sourced snapshots dated 2026-12-11.",
+    "model_note": "Track capacities and speed caps are illustrative model inputs. Several long-distance services are represented only between the study corridor endpoints; their full endpoints are shown separately.",
+    "station_aliases": {
+      "JHS": "VGLJ",
+      "HBJ": "RKMP"
+    }
+  },
+  "stations": [
+    {
+      "code": "NZM",
+      "name": "Hazrat Nizamuddin",
+      "state": null,
+      "zone": null,
+      "latitude": 28.587329999999998,
+      "longitude": 77.254249,
+      "former_codes": [],
+      "corridor_order": 0
+    },
+    {
+      "code": "TKEC",
+      "name": "Tuglakabad East Cabin",
+      "state": null,
+      "zone": null,
+      "latitude": 28.547701,
+      "longitude": 77.276461,
+      "former_codes": [],
+      "corridor_order": 1
+    },
+    {
+      "code": "TKDC",
+      "name": "Tuglakabad Cabin",
+      "state": null,
+      "zone": null,
+      "latitude": 28.458853,
+      "longitude": 77.303032,
+      "former_codes": [],
+      "corridor_order": 2
+    },
+    {
+      "code": "FDB",
+      "name": "Faridabad",
+      "state": null,
+      "zone": null,
+      "latitude": 28.411473,
+      "longitude": 77.30734799999999,
+      "former_codes": [],
+      "corridor_order": 3
+    },
+    {
+      "code": "BVH",
+      "name": "Ballabgarh",
+      "state": null,
+      "zone": null,
+      "latitude": 28.3408609239,
+      "longitude": 77.312775968,
+      "former_codes": [],
+      "corridor_order": 4
+    },
+    {
+      "code": "PYLA",
+      "name": "Piyala Block Hut",
+      "state": null,
+      "zone": null,
+      "latitude": 28.288129,
+      "longitude": 77.317824,
+      "former_codes": [],
+      "corridor_order": 5
+    },
+    {
+      "code": "PWL",
+      "name": "Palwal",
+      "state": null,
+      "zone": null,
+      "latitude": 28.151841,
+      "longitude": 77.34223200000001,
+      "former_codes": [],
+      "corridor_order": 6
+    },
+    {
+      "code": "BNCR",
+      "name": "Banchari",
+      "state": null,
+      "zone": null,
+      "latitude": 27.953084999999998,
+      "longitude": 77.362553,
+      "former_codes": [],
+      "corridor_order": 7
+    },
+    {
+      "code": "KSV",
+      "name": "Kosi Kalan",
+      "state": null,
+      "zone": null,
+      "latitude": 27.788551,
+      "longitude": 77.445999,
+      "former_codes": [],
+      "corridor_order": 8
+    },
+    {
+      "code": "CHJ",
+      "name": "Chata",
+      "state": null,
+      "zone": null,
+      "latitude": 27.711992000000002,
+      "longitude": 77.502978,
+      "former_codes": [],
+      "corridor_order": 9
+    },
+    {
+      "code": "MTJ",
+      "name": "Mathura Jn",
+      "state": null,
+      "zone": null,
+      "latitude": 27.480145,
+      "longitude": 77.67311699999999,
+      "former_codes": [],
+      "corridor_order": 10
+    },
+    {
+      "code": "RKM",
+      "name": "Raja Ki Mandi",
+      "state": null,
+      "zone": null,
+      "latitude": 27.193811,
+      "longitude": 77.996613,
+      "former_codes": [],
+      "corridor_order": 11
+    },
+    {
+      "code": "AGC",
+      "name": "Agra Cantt.",
+      "state": null,
+      "zone": null,
+      "latitude": 27.157992,
+      "longitude": 77.990153,
+      "former_codes": [],
+      "corridor_order": 12
+    },
+    {
+      "code": "BHA",
+      "name": "Bhandai",
+      "state": null,
+      "zone": null,
+      "latitude": 27.06906445,
+      "longitude": 77.96680748,
+      "former_codes": [],
+      "corridor_order": 13
+    },
+    {
+      "code": "JJ",
+      "name": "Jajau",
+      "state": null,
+      "zone": null,
+      "latitude": 26.934561,
+      "longitude": 77.936725,
+      "former_codes": [],
+      "corridor_order": 14
+    },
+    {
+      "code": "MIA",
+      "name": "Mania",
+      "state": null,
+      "zone": null,
+      "latitude": 26.805806,
+      "longitude": 77.91964999999999,
+      "former_codes": [],
+      "corridor_order": 15
+    },
+    {
+      "code": "DHO",
+      "name": "Dhaulpur",
+      "state": null,
+      "zone": null,
+      "latitude": 26.697592,
+      "longitude": 77.90604900000001,
+      "former_codes": [],
+      "corridor_order": 16
+    },
+    {
+      "code": "GHER",
+      "name": "Gher",
+      "state": null,
+      "zone": null,
+      "latitude": 26.666953,
+      "longitude": 77.950981,
+      "former_codes": [],
+      "corridor_order": 17
+    },
+    {
+      "code": "HET",
+      "name": "Hetampur",
+      "state": null,
+      "zone": null,
+      "latitude": 26.611148,
+      "longitude": 77.942969,
+      "former_codes": [],
+      "corridor_order": 18
+    },
+    {
+      "code": "SIKD",
+      "name": "Sikroda Kwanri",
+      "state": null,
+      "zone": null,
+      "latitude": 26.569564,
+      "longitude": 77.96285300000001,
+      "former_codes": [],
+      "corridor_order": 19
+    },
+    {
+      "code": "MRA",
+      "name": "Morena",
+      "state": null,
+      "zone": null,
+      "latitude": 26.500504,
+      "longitude": 78.003442,
+      "former_codes": [],
+      "corridor_order": 20
+    },
+    {
+      "code": "SANK",
+      "name": "Sank",
+      "state": null,
+      "zone": null,
+      "latitude": 26.430519999999998,
+      "longitude": 78.059751,
+      "former_codes": [],
+      "corridor_order": 21
+    },
+    {
+      "code": "NUB",
+      "name": "Nurabad",
+      "state": null,
+      "zone": null,
+      "latitude": 26.406043999999998,
+      "longitude": 78.078092,
+      "former_codes": [],
+      "corridor_order": 22
+    },
+    {
+      "code": "BAO",
+      "name": "Banmor",
+      "state": null,
+      "zone": null,
+      "latitude": 26.355565,
+      "longitude": 78.0989272,
+      "former_codes": [],
+      "corridor_order": 23
+    },
+    {
+      "code": "RRU",
+      "name": "Rayaru",
+      "state": null,
+      "zone": null,
+      "latitude": 26.307454,
+      "longitude": 78.12986400000001,
+      "former_codes": [],
+      "corridor_order": 24
+    },
+    {
+      "code": "BLNR",
+      "name": "Birlanagar",
+      "state": null,
+      "zone": null,
+      "latitude": 26.237555,
+      "longitude": 78.1953108,
+      "former_codes": [],
+      "corridor_order": 25
+    },
+    {
+      "code": "GWL",
+      "name": "Gwalior Junction",
+      "state": null,
+      "zone": null,
+      "latitude": 26.216483,
+      "longitude": 78.18229199999999,
+      "former_codes": [],
+      "corridor_order": 26
+    },
+    {
+      "code": "STLI",
+      "name": "Sithouli",
+      "state": null,
+      "zone": null,
+      "latitude": 26.145594,
+      "longitude": 78.18700399999999,
+      "former_codes": [],
+      "corridor_order": 27
+    },
+    {
+      "code": "SLV",
+      "name": "Sandalpur",
+      "state": null,
+      "zone": null,
+      "latitude": 26.113488,
+      "longitude": 78.19639500000001,
+      "former_codes": [],
+      "corridor_order": 28
+    },
+    {
+      "code": "ARI",
+      "name": "Antri",
+      "state": null,
+      "zone": null,
+      "latitude": 26.0352337224,
+      "longitude": 78.2266994458,
+      "former_codes": [],
+      "corridor_order": 29
+    },
+    {
+      "code": "AEH",
+      "name": "Anant Paith",
+      "state": null,
+      "zone": null,
+      "latitude": 25.955389501299997,
+      "longitude": 78.2761320917,
+      "former_codes": [],
+      "corridor_order": 30
+    },
+    {
+      "code": "SMTL",
+      "name": "Simariatal",
+      "state": null,
+      "zone": null,
+      "latitude": 25.9219956094,
+      "longitude": 78.3042595734,
+      "former_codes": [],
+      "corridor_order": 31
+    },
+    {
+      "code": "DBA",
+      "name": "Dabra",
+      "state": null,
+      "zone": null,
+      "latitude": 25.881197,
+      "longitude": 78.331015,
+      "former_codes": [],
+      "corridor_order": 32
+    },
+    {
+      "code": "KTRA",
+      "name": "Kotra",
+      "state": null,
+      "zone": null,
+      "latitude": 25.811253999999998,
+      "longitude": 78.381661,
+      "former_codes": [],
+      "corridor_order": 33
+    },
+    {
+      "code": "SOR",
+      "name": "Sonagir",
+      "state": null,
+      "zone": null,
+      "latitude": 25.730668,
+      "longitude": 78.409099,
+      "former_codes": [],
+      "corridor_order": 34
+    },
+    {
+      "code": "DAA",
+      "name": "Datia",
+      "state": null,
+      "zone": null,
+      "latitude": 25.641070000000003,
+      "longitude": 78.456356,
+      "former_codes": [],
+      "corridor_order": 35
+    },
+    {
+      "code": "KRQ",
+      "name": "Karari",
+      "state": null,
+      "zone": null,
+      "latitude": 25.530800000000003,
+      "longitude": 78.509084,
+      "former_codes": [],
+      "corridor_order": 36
+    },
+    {
+      "code": "VGLJ",
+      "name": "Virangana Lakshmibai Jhansi Junction",
+      "state": null,
+      "zone": null,
+      "latitude": 25.443585,
+      "longitude": 78.55298499999999,
+      "former_codes": [
+        "JHS"
+      ],
+      "corridor_order": 37
+    },
+    {
+      "code": "JHSA",
+      "name": "Jhansi A Cabin",
+      "state": null,
+      "zone": null,
+      "latitude": 25.41949,
+      "longitude": 78.545787,
+      "former_codes": [],
+      "corridor_order": 38
+    },
+    {
+      "code": "BAB",
+      "name": "Babina",
+      "state": null,
+      "zone": null,
+      "latitude": 25.237832,
+      "longitude": 78.451748,
+      "former_codes": [],
+      "corridor_order": 39
+    },
+    {
+      "code": "BZY",
+      "name": "Basai",
+      "state": null,
+      "zone": null,
+      "latitude": 25.142923,
+      "longitude": 78.394254,
+      "former_codes": [],
+      "corridor_order": 40
+    },
+    {
+      "code": "TBT",
+      "name": "Talbahat",
+      "state": null,
+      "zone": null,
+      "latitude": 25.039255,
+      "longitude": 78.414552,
+      "former_codes": [],
+      "corridor_order": 41
+    },
+    {
+      "code": "DLA",
+      "name": "Doulta",
+      "state": null,
+      "zone": null,
+      "latitude": 24.998509000000002,
+      "longitude": 78.42932499999999,
+      "former_codes": [],
+      "corridor_order": 42
+    },
+    {
+      "code": "LAR",
+      "name": "Lalitpur",
+      "state": null,
+      "zone": null,
+      "latitude": 24.688222,
+      "longitude": 78.395791,
+      "former_codes": [],
+      "corridor_order": 43
+    },
+    {
+      "code": "JLN",
+      "name": "Jakhalaun",
+      "state": null,
+      "zone": null,
+      "latitude": 24.547359,
+      "longitude": 78.341911,
+      "former_codes": [],
+      "corridor_order": 44
+    },
+    {
+      "code": "DUA",
+      "name": "Dhaura",
+      "state": null,
+      "zone": null,
+      "latitude": 24.44965,
+      "longitude": 78.321791,
+      "former_codes": [],
+      "corridor_order": 45
+    },
+    {
+      "code": "BINA",
+      "name": "Bina Jn",
+      "state": null,
+      "zone": null,
+      "latitude": 24.170973500000002,
+      "longitude": 78.1831998,
+      "former_codes": [],
+      "corridor_order": 46
+    },
+    {
+      "code": "MABA",
+      "name": "Mandi Bamora",
+      "state": null,
+      "zone": null,
+      "latitude": 24.054032,
+      "longitude": 78.08243700000001,
+      "former_codes": [],
+      "corridor_order": 47
+    },
+    {
+      "code": "CLHT",
+      "name": "Chulheta",
+      "state": null,
+      "zone": null,
+      "latitude": 23.945912,
+      "longitude": 78.018483,
+      "former_codes": [],
+      "corridor_order": 48
+    },
+    {
+      "code": "RKDI",
+      "name": "Raukheri",
+      "state": null,
+      "zone": null,
+      "latitude": 23.886485,
+      "longitude": 77.981962,
+      "former_codes": [],
+      "corridor_order": 49
+    },
+    {
+      "code": "BAQ",
+      "name": "Ganj Basoda",
+      "state": null,
+      "zone": null,
+      "latitude": 23.845347,
+      "longitude": 77.944826,
+      "former_codes": [],
+      "corridor_order": 50
+    },
+    {
+      "code": "GLG",
+      "name": "Gulabhganj",
+      "state": null,
+      "zone": null,
+      "latitude": 23.684375,
+      "longitude": 77.912351,
+      "former_codes": [],
+      "corridor_order": 51
+    },
+    {
+      "code": "BHS",
+      "name": "Vidisha",
+      "state": null,
+      "zone": null,
+      "latitude": 23.5222886,
+      "longitude": 77.8148356,
+      "former_codes": [],
+      "corridor_order": 52
+    },
+    {
+      "code": "BTWN",
+      "name": "Betwa Cabin",
+      "state": null,
+      "zone": null,
+      "latitude": 23.509200999999997,
+      "longitude": 77.787463,
+      "former_codes": [],
+      "corridor_order": 53
+    },
+    {
+      "code": "SCI",
+      "name": "Sanchi",
+      "state": null,
+      "zone": null,
+      "latitude": 23.488096,
+      "longitude": 77.735783,
+      "former_codes": [],
+      "corridor_order": 54
+    },
+    {
+      "code": "NSZ",
+      "name": "Bhopal Nishatpura",
+      "state": null,
+      "zone": null,
+      "latitude": 23.278225,
+      "longitude": 77.41876900000001,
+      "former_codes": [],
+      "corridor_order": 55
+    },
+    {
+      "code": "BPL",
+      "name": "Bhopal Jn",
+      "state": null,
+      "zone": null,
+      "latitude": 23.266884384300003,
+      "longitude": 77.4131428577,
+      "former_codes": [],
+      "corridor_order": 56
+    },
+    {
+      "code": "RKMP",
+      "name": "Rani Kamalapati",
+      "state": null,
+      "zone": null,
+      "latitude": 23.221979,
+      "longitude": 77.43942899999999,
+      "former_codes": [
+        "HBJ"
+      ],
+      "corridor_order": 57
+    },
+    {
+      "code": "OKAC",
+      "name": "Okac",
+      "state": null,
+      "zone": null,
+      "latitude": null,
+      "longitude": null,
+      "former_codes": [],
+      "corridor_order": 58
+    }
+  ],
+  "track_segments": [
+    {
+      "code": "SEG-AEH-ARI",
+      "from_station_code": "AEH",
+      "to_station_code": "ARI",
+      "distance_km": 10.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AEH-SMTL",
+      "from_station_code": "AEH",
+      "to_station_code": "SMTL",
+      "distance_km": 5.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-BHA",
+      "from_station_code": "AGC",
+      "to_station_code": "BHA",
+      "distance_km": 11.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-BNCR",
+      "from_station_code": "AGC",
+      "to_station_code": "BNCR",
+      "distance_km": 117.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-DHO",
+      "from_station_code": "AGC",
+      "to_station_code": "DHO",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-GHER",
+      "from_station_code": "AGC",
+      "to_station_code": "GHER",
+      "distance_km": 59.5,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-GWL",
+      "from_station_code": "AGC",
+      "to_station_code": "GWL",
+      "distance_km": 118.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-MRA",
+      "from_station_code": "AGC",
+      "to_station_code": "MRA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-MTJ",
+      "from_station_code": "AGC",
+      "to_station_code": "MTJ",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-NZM",
+      "from_station_code": "AGC",
+      "to_station_code": "NZM",
+      "distance_km": 187.5,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-AGC-RKM",
+      "from_station_code": "AGC",
+      "to_station_code": "RKM",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-ARI-STLI",
+      "from_station_code": "ARI",
+      "to_station_code": "STLI",
+      "distance_km": 14.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAB-BINA",
+      "from_station_code": "BAB",
+      "to_station_code": "BINA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAB-BZY",
+      "from_station_code": "BAB",
+      "to_station_code": "BZY",
+      "distance_km": 7.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAB-LAR",
+      "from_station_code": "BAB",
+      "to_station_code": "LAR",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAB-VGLJ",
+      "from_station_code": "BAB",
+      "to_station_code": "VGLJ",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAO-GWL",
+      "from_station_code": "BAO",
+      "to_station_code": "GWL",
+      "distance_km": 19.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAO-MRA",
+      "from_station_code": "BAO",
+      "to_station_code": "MRA",
+      "distance_km": 20.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAO-NUB",
+      "from_station_code": "BAO",
+      "to_station_code": "NUB",
+      "distance_km": 6.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAO-RRU",
+      "from_station_code": "BAO",
+      "to_station_code": "RRU",
+      "distance_km": 7.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAQ-BHS",
+      "from_station_code": "BAQ",
+      "to_station_code": "BHS",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAQ-BINA",
+      "from_station_code": "BAQ",
+      "to_station_code": "BINA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAQ-GLG",
+      "from_station_code": "BAQ",
+      "to_station_code": "GLG",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BAQ-MABA",
+      "from_station_code": "BAQ",
+      "to_station_code": "MABA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BHA-JJ",
+      "from_station_code": "BHA",
+      "to_station_code": "JJ",
+      "distance_km": 15.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BHS-BINA",
+      "from_station_code": "BHS",
+      "to_station_code": "BINA",
+      "distance_km": 44.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BHS-BPL",
+      "from_station_code": "BHS",
+      "to_station_code": "BPL",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BHS-GLG",
+      "from_station_code": "BHS",
+      "to_station_code": "GLG",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BHS-SCI",
+      "from_station_code": "BHS",
+      "to_station_code": "SCI",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BINA-BPL",
+      "from_station_code": "BINA",
+      "to_station_code": "BPL",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BINA-CLHT",
+      "from_station_code": "BINA",
+      "to_station_code": "CLHT",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BINA-DLA",
+      "from_station_code": "BINA",
+      "to_station_code": "DLA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BINA-DUA",
+      "from_station_code": "BINA",
+      "to_station_code": "DUA",
+      "distance_km": 18.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BINA-LAR",
+      "from_station_code": "BINA",
+      "to_station_code": "LAR",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BINA-MABA",
+      "from_station_code": "BINA",
+      "to_station_code": "MABA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BLNR-GWL",
+      "from_station_code": "BLNR",
+      "to_station_code": "GWL",
+      "distance_km": 3.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BLNR-RRU",
+      "from_station_code": "BLNR",
+      "to_station_code": "RRU",
+      "distance_km": 10.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BNCR-GHER",
+      "from_station_code": "BNCR",
+      "to_station_code": "GHER",
+      "distance_km": 177.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BNCR-MTJ",
+      "from_station_code": "BNCR",
+      "to_station_code": "MTJ",
+      "distance_km": 33.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BNCR-PYLA",
+      "from_station_code": "BNCR",
+      "to_station_code": "PYLA",
+      "distance_km": 39.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BPL-NSZ",
+      "from_station_code": "BPL",
+      "to_station_code": "NSZ",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BPL-SCI",
+      "from_station_code": "BPL",
+      "to_station_code": "SCI",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BTWN-NSZ",
+      "from_station_code": "BTWN",
+      "to_station_code": "NSZ",
+      "distance_km": 47.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BTWN-RKDI",
+      "from_station_code": "BTWN",
+      "to_station_code": "RKDI",
+      "distance_km": 50.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BVH-FDB",
+      "from_station_code": "BVH",
+      "to_station_code": "FDB",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BVH-KSV",
+      "from_station_code": "BVH",
+      "to_station_code": "KSV",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BVH-NZM",
+      "from_station_code": "BVH",
+      "to_station_code": "NZM",
+      "distance_km": 29.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BVH-PWL",
+      "from_station_code": "BVH",
+      "to_station_code": "PWL",
+      "distance_km": 21.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BZY-LAR",
+      "from_station_code": "BZY",
+      "to_station_code": "LAR",
+      "distance_km": 52.5,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-BZY-TBT",
+      "from_station_code": "BZY",
+      "to_station_code": "TBT",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-CHJ-KSV",
+      "from_station_code": "CHJ",
+      "to_station_code": "KSV",
+      "distance_km": 10.5,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-CHJ-MTJ",
+      "from_station_code": "CHJ",
+      "to_station_code": "MTJ",
+      "distance_km": 32.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-CLHT-DLA",
+      "from_station_code": "CLHT",
+      "to_station_code": "DLA",
+      "distance_km": 131.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-CLHT-RKDI",
+      "from_station_code": "CLHT",
+      "to_station_code": "RKDI",
+      "distance_km": 8.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DAA-DBA",
+      "from_station_code": "DAA",
+      "to_station_code": "DBA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DAA-KRQ",
+      "from_station_code": "DAA",
+      "to_station_code": "KRQ",
+      "distance_km": 14.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DAA-SOR",
+      "from_station_code": "DAA",
+      "to_station_code": "SOR",
+      "distance_km": 11.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DAA-VGLJ",
+      "from_station_code": "DAA",
+      "to_station_code": "VGLJ",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DBA-GWL",
+      "from_station_code": "DBA",
+      "to_station_code": "GWL",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DBA-KTRA",
+      "from_station_code": "DBA",
+      "to_station_code": "KTRA",
+      "distance_km": 10.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DBA-SMTL",
+      "from_station_code": "DBA",
+      "to_station_code": "SMTL",
+      "distance_km": 5.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DBA-SOR",
+      "from_station_code": "DBA",
+      "to_station_code": "SOR",
+      "distance_km": 10.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DHO-GHER",
+      "from_station_code": "DHO",
+      "to_station_code": "GHER",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DHO-HET",
+      "from_station_code": "DHO",
+      "to_station_code": "HET",
+      "distance_km": 11.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DHO-MIA",
+      "from_station_code": "DHO",
+      "to_station_code": "MIA",
+      "distance_km": 13.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DHO-MRA",
+      "from_station_code": "DHO",
+      "to_station_code": "MRA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DLA-JHSA",
+      "from_station_code": "DLA",
+      "to_station_code": "JHSA",
+      "distance_km": 52.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DUA-JLN",
+      "from_station_code": "DUA",
+      "to_station_code": "JLN",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-DUA-LAR",
+      "from_station_code": "DUA",
+      "to_station_code": "LAR",
+      "distance_km": 28.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-FDB-KSV",
+      "from_station_code": "FDB",
+      "to_station_code": "KSV",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-FDB-MTJ",
+      "from_station_code": "FDB",
+      "to_station_code": "MTJ",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-FDB-NZM",
+      "from_station_code": "FDB",
+      "to_station_code": "NZM",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-FDB-PYLA",
+      "from_station_code": "FDB",
+      "to_station_code": "PYLA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-FDB-TKDC",
+      "from_station_code": "FDB",
+      "to_station_code": "TKDC",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GHER-GWL",
+      "from_station_code": "GHER",
+      "to_station_code": "GWL",
+      "distance_km": 62.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GHER-MRA",
+      "from_station_code": "GHER",
+      "to_station_code": "MRA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GHER-SLV",
+      "from_station_code": "GHER",
+      "to_station_code": "SLV",
+      "distance_km": 71.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GWL-MRA",
+      "from_station_code": "GWL",
+      "to_station_code": "MRA",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GWL-SLV",
+      "from_station_code": "GWL",
+      "to_station_code": "SLV",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GWL-STLI",
+      "from_station_code": "GWL",
+      "to_station_code": "STLI",
+      "distance_km": 8.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-GWL-VGLJ",
+      "from_station_code": "GWL",
+      "to_station_code": "VGLJ",
+      "distance_km": 49.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-HET-SIKD",
+      "from_station_code": "HET",
+      "to_station_code": "SIKD",
+      "distance_km": 5.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-JHSA-VGLJ",
+      "from_station_code": "JHSA",
+      "to_station_code": "VGLJ",
+      "distance_km": 3.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-JJ-MIA",
+      "from_station_code": "JJ",
+      "to_station_code": "MIA",
+      "distance_km": 15.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-JLN-LAR",
+      "from_station_code": "JLN",
+      "to_station_code": "LAR",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-KRQ-VGLJ",
+      "from_station_code": "KRQ",
+      "to_station_code": "VGLJ",
+      "distance_km": 11.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-KSV-MTJ",
+      "from_station_code": "KSV",
+      "to_station_code": "MTJ",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-KSV-PWL",
+      "from_station_code": "KSV",
+      "to_station_code": "PWL",
+      "distance_km": 43.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-KTRA-SOR",
+      "from_station_code": "KTRA",
+      "to_station_code": "SOR",
+      "distance_km": 10.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-LAR-TBT",
+      "from_station_code": "LAR",
+      "to_station_code": "TBT",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-LAR-VGLJ",
+      "from_station_code": "LAR",
+      "to_station_code": "VGLJ",
+      "distance_km": 90.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-MRA-SANK",
+      "from_station_code": "MRA",
+      "to_station_code": "SANK",
+      "distance_km": 10.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-MRA-SIKD",
+      "from_station_code": "MRA",
+      "to_station_code": "SIKD",
+      "distance_km": 9.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-MTJ-NZM",
+      "from_station_code": "MTJ",
+      "to_station_code": "NZM",
+      "distance_km": 70.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-MTJ-RKM",
+      "from_station_code": "MTJ",
+      "to_station_code": "RKM",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-NUB-SANK",
+      "from_station_code": "NUB",
+      "to_station_code": "SANK",
+      "distance_km": 3.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-NZM-OKAC",
+      "from_station_code": "NZM",
+      "to_station_code": "OKAC",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-NZM-TKEC",
+      "from_station_code": "NZM",
+      "to_station_code": "TKEC",
+      "distance_km": 5.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-OKAC-TKEC",
+      "from_station_code": "OKAC",
+      "to_station_code": "TKEC",
+      "distance_km": 1.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-PYLA-TKDC",
+      "from_station_code": "PYLA",
+      "to_station_code": "TKDC",
+      "distance_km": 19.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-RKMP-VGLJ",
+      "from_station_code": "RKMP",
+      "to_station_code": "VGLJ",
+      "distance_km": 297.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-SLV-VGLJ",
+      "from_station_code": "SLV",
+      "to_station_code": "VGLJ",
+      "distance_km": 86.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    },
+    {
+      "code": "SEG-TKDC-TKEC",
+      "from_station_code": "TKDC",
+      "to_station_code": "TKEC",
+      "distance_km": 11.0,
+      "max_speed_kph": 90,
+      "track_count": 1,
+      "bidirectional": true
+    }
+  ],
+  "train_services": [
+    {
+      "code": "11058",
+      "name": "Amritsar Dadar Express",
+      "service_type": "Express",
+      "full_origin_name": "Amritsar Jn",
+      "full_destination_name": "Mumbai Dadar Central",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 1269,
+      "scheduled_arrival_minute": 2115,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": 1267,
+          "departure_minute": 1269,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "FDB",
+          "arrival_minute": 1287,
+          "departure_minute": 1289,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BVH",
+          "arrival_minute": 1302,
+          "departure_minute": 1304,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "PWL",
+          "arrival_minute": 1348,
+          "departure_minute": 1350,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "KSV",
+          "arrival_minute": 1380,
+          "departure_minute": 1382,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "MTJ",
+          "arrival_minute": 1425,
+          "departure_minute": 1435,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "RKM",
+          "arrival_minute": 1478,
+          "departure_minute": 1480,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "AGC",
+          "arrival_minute": 1495,
+          "departure_minute": 1505,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "DHO",
+          "arrival_minute": 1541,
+          "departure_minute": 1543,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "MRA",
+          "arrival_minute": 1565,
+          "departure_minute": 1567,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "GWL",
+          "arrival_minute": 1620,
+          "departure_minute": 1628,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "DBA",
+          "arrival_minute": 1661,
+          "departure_minute": 1663,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "SOR",
+          "arrival_minute": 1681,
+          "departure_minute": 1683,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "DAA",
+          "arrival_minute": 1698,
+          "departure_minute": 1700,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "VGLJ",
+          "arrival_minute": 1735,
+          "departure_minute": 1745,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "BAB",
+          "arrival_minute": 1768,
+          "departure_minute": 1770,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "BZY",
+          "arrival_minute": 1784,
+          "departure_minute": 1786,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "TBT",
+          "arrival_minute": 1801,
+          "departure_minute": 1803,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "LAR",
+          "arrival_minute": 1844,
+          "departure_minute": 1846,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "JLN",
+          "arrival_minute": 1861,
+          "departure_minute": 1863,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "DUA",
+          "arrival_minute": 1870,
+          "departure_minute": 1872,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "BINA",
+          "arrival_minute": 1970,
+          "departure_minute": 1975,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 22,
+          "station_code": "MABA",
+          "arrival_minute": 1990,
+          "departure_minute": 1992,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 23,
+          "station_code": "BAQ",
+          "arrival_minute": 2014,
+          "departure_minute": 2016,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 24,
+          "station_code": "BHS",
+          "arrival_minute": 2052,
+          "departure_minute": 2054,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 25,
+          "station_code": "BPL",
+          "arrival_minute": 2115,
+          "departure_minute": 2120,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "18238",
+      "name": "Chhattisgarh Express",
+      "service_type": "Express",
+      "full_origin_name": "Amritsar Jn",
+      "full_destination_name": "Bilaspur Jn",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 280,
+      "scheduled_arrival_minute": 1130,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": 255,
+          "departure_minute": 280,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BVH",
+          "arrival_minute": 309,
+          "departure_minute": 311,
+          "cumulative_distance_km": 29.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "PWL",
+          "arrival_minute": 341,
+          "departure_minute": 343,
+          "cumulative_distance_km": 51.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "KSV",
+          "arrival_minute": 373,
+          "departure_minute": 375,
+          "cumulative_distance_km": 95.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "CHJ",
+          "arrival_minute": 386,
+          "departure_minute": 388,
+          "cumulative_distance_km": 105.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "MTJ",
+          "arrival_minute": 425,
+          "departure_minute": 430,
+          "cumulative_distance_km": 137.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "RKM",
+          "arrival_minute": 486,
+          "departure_minute": 488,
+          "cumulative_distance_km": 188.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "AGC",
+          "arrival_minute": 510,
+          "departure_minute": 520,
+          "cumulative_distance_km": 192.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "DHO",
+          "arrival_minute": 555,
+          "departure_minute": 557,
+          "cumulative_distance_km": 246.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "MRA",
+          "arrival_minute": 585,
+          "departure_minute": 587,
+          "cumulative_distance_km": 271.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "BAO",
+          "arrival_minute": 604,
+          "departure_minute": 606,
+          "cumulative_distance_km": 291.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "GWL",
+          "arrival_minute": 630,
+          "departure_minute": 635,
+          "cumulative_distance_km": 310.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "DBA",
+          "arrival_minute": 668,
+          "departure_minute": 670,
+          "cumulative_distance_km": 353.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "SOR",
+          "arrival_minute": 708,
+          "departure_minute": 710,
+          "cumulative_distance_km": 372.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "DAA",
+          "arrival_minute": 733,
+          "departure_minute": 735,
+          "cumulative_distance_km": 383.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "VGLJ",
+          "arrival_minute": 790,
+          "departure_minute": 800,
+          "cumulative_distance_km": 408.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "BAB",
+          "arrival_minute": 823,
+          "departure_minute": 825,
+          "cumulative_distance_km": 434.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "BZY",
+          "arrival_minute": 839,
+          "departure_minute": 841,
+          "cumulative_distance_km": 447.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "LAR",
+          "arrival_minute": 878,
+          "departure_minute": 880,
+          "cumulative_distance_km": 500.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "DUA",
+          "arrival_minute": 902,
+          "departure_minute": 904,
+          "cumulative_distance_km": 528.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "BINA",
+          "arrival_minute": 995,
+          "departure_minute": 1000,
+          "cumulative_distance_km": 564.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "MABA",
+          "arrival_minute": 1013,
+          "departure_minute": 1015,
+          "cumulative_distance_km": 581.0
+        },
+        {
+          "sequence": 22,
+          "station_code": "BAQ",
+          "arrival_minute": 1038,
+          "departure_minute": 1040,
+          "cumulative_distance_km": 610.0
+        },
+        {
+          "sequence": 23,
+          "station_code": "BHS",
+          "arrival_minute": 1068,
+          "departure_minute": 1070,
+          "cumulative_distance_km": 650.0
+        },
+        {
+          "sequence": 24,
+          "station_code": "BPL",
+          "arrival_minute": 1130,
+          "departure_minute": 1135,
+          "cumulative_distance_km": 703.0
+        }
+      ]
+    },
+    {
+      "code": "12618",
+      "name": "NEW DELHI H NIZAMUDDIN - ERNAKULAM Mangala Lakshadweep Exp",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Ernakulam Jn",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 560,
+      "scheduled_arrival_minute": 1185,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 560,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "OKAC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "FDB",
+          "arrival_minute": 580,
+          "departure_minute": 582,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "MTJ",
+          "arrival_minute": 682,
+          "departure_minute": 685,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "AGC",
+          "arrival_minute": 740,
+          "departure_minute": 745,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "MRA",
+          "arrival_minute": 798,
+          "departure_minute": 800,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "GWL",
+          "arrival_minute": 840,
+          "departure_minute": 845,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "VGLJ",
+          "arrival_minute": 925,
+          "departure_minute": 935,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "BINA",
+          "arrival_minute": 1065,
+          "departure_minute": 1070,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "BPL",
+          "arrival_minute": 1185,
+          "departure_minute": 1195,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12780",
+      "name": "DELHI H NIZAMUDDIN - VASCO DA GAMA Goa Exp",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Vasco Da Gama",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 905,
+      "scheduled_arrival_minute": 1510,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 905,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 5.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 16.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 37.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 77.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "MTJ",
+          "arrival_minute": 1008,
+          "departure_minute": 1010,
+          "cumulative_distance_km": 142.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "AGC",
+          "arrival_minute": 1065,
+          "departure_minute": 1070,
+          "cumulative_distance_km": 199.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 260.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "GWL",
+          "arrival_minute": 1175,
+          "departure_minute": 1178,
+          "cumulative_distance_km": 322.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 335.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "VGLJ",
+          "arrival_minute": 1270,
+          "departure_minute": 1282,
+          "cumulative_distance_km": 423.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 426.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 481.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 617.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 625.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 677.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 726.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "BPL",
+          "arrival_minute": 1510,
+          "departure_minute": 1520,
+          "cumulative_distance_km": 728.0
+        }
+      ]
+    },
+    {
+      "code": "12642",
+      "name": "D H NIZAMUDDIN - KANYAKUMARI Thirukkural Exp",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Kanyakumari",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 360,
+      "scheduled_arrival_minute": 1030,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 360,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 5.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 16.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 35.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 74.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "AGC",
+          "arrival_minute": 550,
+          "departure_minute": 555,
+          "cumulative_distance_km": 191.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 251.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 322.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "VGLJ",
+          "arrival_minute": 765,
+          "departure_minute": 775,
+          "cumulative_distance_km": 407.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 410.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 463.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 594.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 602.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 651.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 699.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "BPL",
+          "arrival_minute": 1030,
+          "departure_minute": 1035,
+          "cumulative_distance_km": 700.0
+        }
+      ]
+    },
+    {
+      "code": "12722",
+      "name": "Dakshin SF Express",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Hyderabad Deccan",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 1370,
+      "scheduled_arrival_minute": 2045,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 1370,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "FDB",
+          "arrival_minute": 1388,
+          "departure_minute": 1390,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BVH",
+          "arrival_minute": 1401,
+          "departure_minute": 1403,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "KSV",
+          "arrival_minute": 1450,
+          "departure_minute": 1452,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "MTJ",
+          "arrival_minute": 1490,
+          "departure_minute": 1495,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "AGC",
+          "arrival_minute": 1550,
+          "departure_minute": 1555,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "MRA",
+          "arrival_minute": 1608,
+          "departure_minute": 1610,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "GWL",
+          "arrival_minute": 1648,
+          "departure_minute": 1653,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "VGLJ",
+          "arrival_minute": 1745,
+          "departure_minute": 1755,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "BAB",
+          "arrival_minute": 1778,
+          "departure_minute": 1780,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "LAR",
+          "arrival_minute": 1832,
+          "departure_minute": 1834,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "BINA",
+          "arrival_minute": 1915,
+          "departure_minute": 1920,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "MABA",
+          "arrival_minute": 1935,
+          "departure_minute": 1937,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "BAQ",
+          "arrival_minute": 1958,
+          "departure_minute": 1960,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "BHS",
+          "arrival_minute": 1986,
+          "departure_minute": 1988,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "BPL",
+          "arrival_minute": 2045,
+          "departure_minute": 2050,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12652",
+      "name": "DELHI H NIZAMUDDIN - MADURAI Tamil Nadu S Kranti",
+      "service_type": "SKr",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Madurai Jn",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 445,
+      "scheduled_arrival_minute": 1065,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 445,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 5.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 16.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 35.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 74.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 251.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 322.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "VGLJ",
+          "arrival_minute": 830,
+          "departure_minute": 840,
+          "cumulative_distance_km": 408.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 411.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 463.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 594.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 602.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 652.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 699.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "BPL",
+          "arrival_minute": 1065,
+          "departure_minute": 1075,
+          "cumulative_distance_km": 701.0
+        }
+      ]
+    },
+    {
+      "code": "16032",
+      "name": "Andaman Express",
+      "service_type": "Express",
+      "full_origin_name": "Jammu Tawi",
+      "full_destination_name": "Chennai Central",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 890,
+      "scheduled_arrival_minute": 1625,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": 865,
+          "departure_minute": 890,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "FDB",
+          "arrival_minute": 908,
+          "departure_minute": 910,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "MTJ",
+          "arrival_minute": 1045,
+          "departure_minute": 1050,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "AGC",
+          "arrival_minute": 1110,
+          "departure_minute": 1115,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "MRA",
+          "arrival_minute": 1168,
+          "departure_minute": 1170,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "GWL",
+          "arrival_minute": 1209,
+          "departure_minute": 1212,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "VGLJ",
+          "arrival_minute": 1330,
+          "departure_minute": 1340,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "BAB",
+          "arrival_minute": 1363,
+          "departure_minute": 1365,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "BINA",
+          "arrival_minute": 1515,
+          "departure_minute": 1520,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "BPL",
+          "arrival_minute": 1625,
+          "departure_minute": 1630,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12406",
+      "name": "H.Nizamuddin-Bhusaval Gondwana Express",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Bhusaval Jn",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 925,
+      "scheduled_arrival_minute": 1575,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 925,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "MTJ",
+          "arrival_minute": 1058,
+          "departure_minute": 1060,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "AGC",
+          "arrival_minute": 1127,
+          "departure_minute": 1130,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "GWL",
+          "arrival_minute": 1222,
+          "departure_minute": 1225,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "VGLJ",
+          "arrival_minute": 1305,
+          "departure_minute": 1317,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "LAR",
+          "arrival_minute": 1378,
+          "departure_minute": 1380,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "BINA",
+          "arrival_minute": 1445,
+          "departure_minute": 1460,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "BHS",
+          "arrival_minute": 1513,
+          "departure_minute": 1515,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "BPL",
+          "arrival_minute": 1575,
+          "departure_minute": 1585,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12410",
+      "name": "Gondwana Express",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Raigarh",
+      "origin_station_code": "NZM",
+      "destination_station_code": "BPL",
+      "scheduled_departure_minute": 925,
+      "scheduled_arrival_minute": 1575,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 925,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "MTJ",
+          "arrival_minute": 1058,
+          "departure_minute": 1060,
+          "cumulative_distance_km": 139.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "AGC",
+          "arrival_minute": 1127,
+          "departure_minute": 1130,
+          "cumulative_distance_km": 194.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "GWL",
+          "arrival_minute": 1222,
+          "departure_minute": 1225,
+          "cumulative_distance_km": 313.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "VGLJ",
+          "arrival_minute": 1305,
+          "departure_minute": 1317,
+          "cumulative_distance_km": 412.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "LAR",
+          "arrival_minute": 1378,
+          "departure_minute": 1380,
+          "cumulative_distance_km": 504.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "BINA",
+          "arrival_minute": 1445,
+          "departure_minute": 1460,
+          "cumulative_distance_km": 568.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "BHS",
+          "arrival_minute": 1513,
+          "departure_minute": 1515,
+          "cumulative_distance_km": 655.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "BPL",
+          "arrival_minute": 1575,
+          "departure_minute": 1585,
+          "cumulative_distance_km": 708.0
+        }
+      ]
+    },
+    {
+      "code": "11057",
+      "name": "Dadar Amritsar Express",
+      "service_type": "Express",
+      "full_origin_name": "Mumbai Dadar Central",
+      "full_destination_name": "Amritsar Jn",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 935,
+      "scheduled_arrival_minute": 1665,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 930,
+          "departure_minute": 935,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "SCI",
+          "arrival_minute": 963,
+          "departure_minute": 965,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BHS",
+          "arrival_minute": 977,
+          "departure_minute": 979,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "GLG",
+          "arrival_minute": 995,
+          "departure_minute": 997,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "BAQ",
+          "arrival_minute": 1013,
+          "departure_minute": 1015,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "MABA",
+          "arrival_minute": 1038,
+          "departure_minute": 1040,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "BINA",
+          "arrival_minute": 1070,
+          "departure_minute": 1075,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "DUA",
+          "arrival_minute": 1101,
+          "departure_minute": 1103,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "LAR",
+          "arrival_minute": 1130,
+          "departure_minute": 1132,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "TBT",
+          "arrival_minute": 1160,
+          "departure_minute": 1162,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "BZY",
+          "arrival_minute": 1175,
+          "departure_minute": 1177,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "BAB",
+          "arrival_minute": 1190,
+          "departure_minute": 1192,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "VGLJ",
+          "arrival_minute": 1230,
+          "departure_minute": 1240,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "DAA",
+          "arrival_minute": 1260,
+          "departure_minute": 1262,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "SOR",
+          "arrival_minute": 1273,
+          "departure_minute": 1275,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "DBA",
+          "arrival_minute": 1291,
+          "departure_minute": 1293,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "GWL",
+          "arrival_minute": 1337,
+          "departure_minute": 1345,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "MRA",
+          "arrival_minute": 1370,
+          "departure_minute": 1372,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "DHO",
+          "arrival_minute": 1395,
+          "departure_minute": 1397,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "AGC",
+          "arrival_minute": 1448,
+          "departure_minute": 1458,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "RKM",
+          "arrival_minute": 1465,
+          "departure_minute": 1467,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "MTJ",
+          "arrival_minute": 1515,
+          "departure_minute": 1525,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 22,
+          "station_code": "KSV",
+          "arrival_minute": 1553,
+          "departure_minute": 1555,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 23,
+          "station_code": "PWL",
+          "arrival_minute": 1608,
+          "departure_minute": 1610,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 24,
+          "station_code": "BVH",
+          "arrival_minute": 1628,
+          "departure_minute": 1630,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 25,
+          "station_code": "FDB",
+          "arrival_minute": 1641,
+          "departure_minute": 1643,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 26,
+          "station_code": "NZM",
+          "arrival_minute": 1665,
+          "departure_minute": 1667,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "18237",
+      "name": "Chhattisgarh Express",
+      "service_type": "Express",
+      "full_origin_name": "Bilaspur Jn",
+      "full_destination_name": "Amritsar Jn",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 430,
+      "scheduled_arrival_minute": 1185,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 425,
+          "departure_minute": 430,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BHS",
+          "arrival_minute": 469,
+          "departure_minute": 470,
+          "cumulative_distance_km": 52.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BAQ",
+          "arrival_minute": 499,
+          "departure_minute": 500,
+          "cumulative_distance_km": 92.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "MABA",
+          "arrival_minute": 529,
+          "departure_minute": 530,
+          "cumulative_distance_km": 121.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "BINA",
+          "arrival_minute": 565,
+          "departure_minute": 570,
+          "cumulative_distance_km": 138.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "DUA",
+          "arrival_minute": 597,
+          "departure_minute": 598,
+          "cumulative_distance_km": 173.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "LAR",
+          "arrival_minute": 621,
+          "departure_minute": 622,
+          "cumulative_distance_km": 202.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "BZY",
+          "arrival_minute": 659,
+          "departure_minute": 660,
+          "cumulative_distance_km": 254.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "BAB",
+          "arrival_minute": 674,
+          "departure_minute": 675,
+          "cumulative_distance_km": 267.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "VGLJ",
+          "arrival_minute": 710,
+          "departure_minute": 720,
+          "cumulative_distance_km": 292.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "DAA",
+          "arrival_minute": 741,
+          "departure_minute": 742,
+          "cumulative_distance_km": 317.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "SOR",
+          "arrival_minute": 754,
+          "departure_minute": 755,
+          "cumulative_distance_km": 329.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "DBA",
+          "arrival_minute": 772,
+          "departure_minute": 773,
+          "cumulative_distance_km": 348.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "GWL",
+          "arrival_minute": 830,
+          "departure_minute": 835,
+          "cumulative_distance_km": 390.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "BAO",
+          "arrival_minute": 851,
+          "departure_minute": 852,
+          "cumulative_distance_km": 409.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "MRA",
+          "arrival_minute": 869,
+          "departure_minute": 870,
+          "cumulative_distance_km": 429.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "DHO",
+          "arrival_minute": 897,
+          "departure_minute": 898,
+          "cumulative_distance_km": 453.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "AGC",
+          "arrival_minute": 960,
+          "departure_minute": 970,
+          "cumulative_distance_km": 507.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "RKM",
+          "arrival_minute": 977,
+          "departure_minute": 978,
+          "cumulative_distance_km": 511.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "MTJ",
+          "arrival_minute": 1025,
+          "departure_minute": 1030,
+          "cumulative_distance_km": 561.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "CHJ",
+          "arrival_minute": 1053,
+          "departure_minute": 1054,
+          "cumulative_distance_km": 593.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "KSV",
+          "arrival_minute": 1066,
+          "departure_minute": 1067,
+          "cumulative_distance_km": 604.0
+        },
+        {
+          "sequence": 22,
+          "station_code": "PWL",
+          "arrival_minute": 1119,
+          "departure_minute": 1120,
+          "cumulative_distance_km": 647.0
+        },
+        {
+          "sequence": 23,
+          "station_code": "BVH",
+          "arrival_minute": 1139,
+          "departure_minute": 1140,
+          "cumulative_distance_km": 669.0
+        },
+        {
+          "sequence": 24,
+          "station_code": "FDB",
+          "arrival_minute": 1152,
+          "departure_minute": 1153,
+          "cumulative_distance_km": 677.0
+        },
+        {
+          "sequence": 25,
+          "station_code": "NZM",
+          "arrival_minute": 1185,
+          "departure_minute": 1215,
+          "cumulative_distance_km": 698.0
+        }
+      ]
+    },
+    {
+      "code": "12617",
+      "name": "ERNAKULAM - NEW DELHI H NIZAMUDDIN Mangala Lakshadweep Exp",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Ernakulam Jn",
+      "full_destination_name": "Hazrat Nizamuddin",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 170,
+      "scheduled_arrival_minute": 790,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 160,
+          "departure_minute": 170,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "BINA",
+          "arrival_minute": 290,
+          "departure_minute": 295,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "VGLJ",
+          "arrival_minute": 405,
+          "departure_minute": 415,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "GWL",
+          "arrival_minute": 490,
+          "departure_minute": 495,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "MRA",
+          "arrival_minute": 521,
+          "departure_minute": 522,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "AGC",
+          "arrival_minute": 610,
+          "departure_minute": 618,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "MTJ",
+          "arrival_minute": 665,
+          "departure_minute": 668,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "FDB",
+          "arrival_minute": 759,
+          "departure_minute": 761,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "OKAC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "NZM",
+          "arrival_minute": 790,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12919",
+      "name": "Malwa Express",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Indore Jn Bg",
+      "full_destination_name": "Jammu Tawi",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 1065,
+      "scheduled_arrival_minute": 1715,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 1045,
+          "departure_minute": 1065,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BHS",
+          "arrival_minute": 1103,
+          "departure_minute": 1105,
+          "cumulative_distance_km": 52.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BAQ",
+          "arrival_minute": 1128,
+          "departure_minute": 1130,
+          "cumulative_distance_km": 92.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "BINA",
+          "arrival_minute": 1185,
+          "departure_minute": 1190,
+          "cumulative_distance_km": 137.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "LAR",
+          "arrival_minute": 1232,
+          "departure_minute": 1234,
+          "cumulative_distance_km": 199.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "VGLJ",
+          "arrival_minute": 1307,
+          "departure_minute": 1317,
+          "cumulative_distance_km": 289.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "DAA",
+          "arrival_minute": 1337,
+          "departure_minute": 1339,
+          "cumulative_distance_km": 314.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "DBA",
+          "arrival_minute": 1362,
+          "departure_minute": 1364,
+          "cumulative_distance_km": 344.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "GWL",
+          "arrival_minute": 1407,
+          "departure_minute": 1412,
+          "cumulative_distance_km": 385.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "MRA",
+          "arrival_minute": 1437,
+          "departure_minute": 1439,
+          "cumulative_distance_km": 424.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "DHO",
+          "arrival_minute": 1462,
+          "departure_minute": 1464,
+          "cumulative_distance_km": 448.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "AGC",
+          "arrival_minute": 1520,
+          "departure_minute": 1525,
+          "cumulative_distance_km": 501.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "RKM",
+          "arrival_minute": 1532,
+          "departure_minute": 1534,
+          "cumulative_distance_km": 505.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "MTJ",
+          "arrival_minute": 1575,
+          "departure_minute": 1578,
+          "cumulative_distance_km": 555.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "KSV",
+          "arrival_minute": 1606,
+          "departure_minute": 1608,
+          "cumulative_distance_km": 597.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "PWL",
+          "arrival_minute": 1658,
+          "departure_minute": 1660,
+          "cumulative_distance_km": 640.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "BVH",
+          "arrival_minute": 1678,
+          "departure_minute": 1680,
+          "cumulative_distance_km": 661.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "FDB",
+          "arrival_minute": 1691,
+          "departure_minute": 1693,
+          "cumulative_distance_km": 669.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "NZM",
+          "arrival_minute": 1715,
+          "departure_minute": 1717,
+          "cumulative_distance_km": 690.0
+        }
+      ]
+    },
+    {
+      "code": "16787",
+      "name": "TIRUNELVELI - KATRA Exp",
+      "service_type": "Express",
+      "full_origin_name": "Tirunelveli",
+      "full_destination_name": "S M V D Katra",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 575,
+      "scheduled_arrival_minute": 1240,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 565,
+          "departure_minute": 575,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "VGLJ",
+          "arrival_minute": 830,
+          "departure_minute": 840,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GWL",
+          "arrival_minute": 930,
+          "departure_minute": 935,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "DHO",
+          "arrival_minute": 983,
+          "departure_minute": 984,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "AGC",
+          "arrival_minute": 1045,
+          "departure_minute": 1050,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "FDB",
+          "arrival_minute": 1200,
+          "departure_minute": 1201,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "NZM",
+          "arrival_minute": 1240,
+          "departure_minute": 1270,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12137",
+      "name": "Punjab Mail",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Mumbai Cst",
+      "full_destination_name": "Firozpur Cant",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 580,
+      "scheduled_arrival_minute": 1251,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 575,
+          "departure_minute": 580,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BHS",
+          "arrival_minute": 618,
+          "departure_minute": 620,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BAQ",
+          "arrival_minute": 648,
+          "departure_minute": 650,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "BINA",
+          "arrival_minute": 730,
+          "departure_minute": 735,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "LAR",
+          "arrival_minute": 777,
+          "departure_minute": 779,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "BAB",
+          "arrival_minute": 822,
+          "departure_minute": 824,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "VGLJ",
+          "arrival_minute": 860,
+          "departure_minute": 870,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "DAA",
+          "arrival_minute": 890,
+          "departure_minute": 892,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "DBA",
+          "arrival_minute": 915,
+          "departure_minute": 917,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GWL",
+          "arrival_minute": 960,
+          "departure_minute": 965,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "MRA",
+          "arrival_minute": 990,
+          "departure_minute": 992,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "DHO",
+          "arrival_minute": 1015,
+          "departure_minute": 1017,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "AGC",
+          "arrival_minute": 1070,
+          "departure_minute": 1075,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "RKM",
+          "arrival_minute": 1082,
+          "departure_minute": 1084,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "MTJ",
+          "arrival_minute": 1127,
+          "departure_minute": 1130,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "KSV",
+          "arrival_minute": 1158,
+          "departure_minute": 1160,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "FDB",
+          "arrival_minute": 1224,
+          "departure_minute": 1226,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "NZM",
+          "arrival_minute": 1251,
+          "departure_minute": 1253,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12779",
+      "name": "VASCO DA GAMA - DELHI H NIZAMUDDIN Goa Exp",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Vasco Da Gama",
+      "full_destination_name": "Hazrat Nizamuddin",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 1175,
+      "scheduled_arrival_minute": 1815,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 1170,
+          "departure_minute": 1175,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 1.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 51.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 102.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 110.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 247.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 301.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "VGLJ",
+          "arrival_minute": 1432,
+          "departure_minute": 4,
+          "cumulative_distance_km": 304.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 393.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GWL",
+          "arrival_minute": 1519,
+          "departure_minute": 1522,
+          "cumulative_distance_km": 405.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 467.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "AGC",
+          "arrival_minute": 1620,
+          "departure_minute": 1625,
+          "cumulative_distance_km": 528.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "MTJ",
+          "arrival_minute": 1680,
+          "departure_minute": 1682,
+          "cumulative_distance_km": 585.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 650.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 690.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 711.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 722.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "NZM",
+          "arrival_minute": 1815,
+          "departure_minute": null,
+          "cumulative_distance_km": 727.0
+        }
+      ]
+    },
+    {
+      "code": "11077",
+      "name": "Jhelum Express",
+      "service_type": "Express",
+      "full_origin_name": "Pune Jn",
+      "full_destination_name": "Jammu Tawi",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 555,
+      "scheduled_arrival_minute": 1216,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 550,
+          "departure_minute": 555,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BHS",
+          "arrival_minute": 593,
+          "departure_minute": 595,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BAQ",
+          "arrival_minute": 623,
+          "departure_minute": 625,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "BINA",
+          "arrival_minute": 685,
+          "departure_minute": 690,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "LAR",
+          "arrival_minute": 732,
+          "departure_minute": 734,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "BAB",
+          "arrival_minute": 777,
+          "departure_minute": 779,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "VGLJ",
+          "arrival_minute": 815,
+          "departure_minute": 825,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "DAA",
+          "arrival_minute": 845,
+          "departure_minute": 847,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "DBA",
+          "arrival_minute": 870,
+          "departure_minute": 872,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GWL",
+          "arrival_minute": 915,
+          "departure_minute": 920,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "MRA",
+          "arrival_minute": 945,
+          "departure_minute": 947,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "DHO",
+          "arrival_minute": 970,
+          "departure_minute": 972,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "AGC",
+          "arrival_minute": 1025,
+          "departure_minute": 1030,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "RKM",
+          "arrival_minute": 1037,
+          "departure_minute": 1039,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "MTJ",
+          "arrival_minute": 1084,
+          "departure_minute": 1087,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "FDB",
+          "arrival_minute": 1178,
+          "departure_minute": 1180,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "NZM",
+          "arrival_minute": 1216,
+          "departure_minute": 1218,
+          "cumulative_distance_km": 0.0
+        }
+      ]
+    },
+    {
+      "code": "12641",
+      "name": "KANYAKUMARI - D H NIZAMUDDIN Thirukkural Exp",
+      "service_type": "Superfast Express",
+      "full_origin_name": "Kanyakumari",
+      "full_destination_name": "Hazrat Nizamuddin",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 500,
+      "scheduled_arrival_minute": 1080,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 490,
+          "departure_minute": 500,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 2.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 49.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 99.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 107.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 238.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 290.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "VGLJ",
+          "arrival_minute": 720,
+          "departure_minute": 730,
+          "cumulative_distance_km": 293.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 379.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 450.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "AGC",
+          "arrival_minute": 910,
+          "departure_minute": 915,
+          "cumulative_distance_km": 509.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 627.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 666.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 685.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 696.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "NZM",
+          "arrival_minute": 1080,
+          "departure_minute": null,
+          "cumulative_distance_km": 701.0
+        }
+      ]
+    },
+    {
+      "code": "12651",
+      "name": "MADURAI - DELHI H NIZAMUDDIN Tamil Nadu S Kranti",
+      "service_type": "SKr",
+      "full_origin_name": "Madurai Jn",
+      "full_destination_name": "Hazrat Nizamuddin",
+      "origin_station_code": "BPL",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 500,
+      "scheduled_arrival_minute": 1080,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": true,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "BPL",
+          "arrival_minute": 490,
+          "departure_minute": 500,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "NSZ",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 2.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "BTWN",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 49.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "RKDI",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 99.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "CLHT",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 107.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "DLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 238.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "JHSA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 290.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "VGLJ",
+          "arrival_minute": 720,
+          "departure_minute": 730,
+          "cumulative_distance_km": 293.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "SLV",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 379.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "GHER",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 450.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "BNCR",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 627.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "PYLA",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 666.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "TKDC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 685.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "TKEC",
+          "arrival_minute": null,
+          "departure_minute": null,
+          "cumulative_distance_km": 696.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "NZM",
+          "arrival_minute": 1080,
+          "departure_minute": null,
+          "cumulative_distance_km": 701.0
+        }
+      ]
+    },
+    {
+      "code": "51816",
+      "name": "Agra Jhansi Passenger",
+      "service_type": "Passenger",
+      "full_origin_name": "Agra Cantt.",
+      "full_destination_name": "Jhansi Jn",
+      "origin_station_code": "AGC",
+      "destination_station_code": "VGLJ",
+      "scheduled_departure_minute": 890,
+      "scheduled_arrival_minute": 1250,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": false,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "AGC",
+          "arrival_minute": null,
+          "departure_minute": 890,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BHA",
+          "arrival_minute": 902,
+          "departure_minute": 903,
+          "cumulative_distance_km": 11.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "JJ",
+          "arrival_minute": 916,
+          "departure_minute": 917,
+          "cumulative_distance_km": 26.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "MIA",
+          "arrival_minute": 930,
+          "departure_minute": 931,
+          "cumulative_distance_km": 41.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "DHO",
+          "arrival_minute": 943,
+          "departure_minute": 944,
+          "cumulative_distance_km": 54.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "HET",
+          "arrival_minute": 965,
+          "departure_minute": 966,
+          "cumulative_distance_km": 65.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "SIKD",
+          "arrival_minute": 973,
+          "departure_minute": 974,
+          "cumulative_distance_km": 70.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "MRA",
+          "arrival_minute": 983,
+          "departure_minute": 984,
+          "cumulative_distance_km": 79.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "SANK",
+          "arrival_minute": 994,
+          "departure_minute": 995,
+          "cumulative_distance_km": 89.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "NUB",
+          "arrival_minute": 1001,
+          "departure_minute": 1002,
+          "cumulative_distance_km": 92.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "BAO",
+          "arrival_minute": 1008,
+          "departure_minute": 1009,
+          "cumulative_distance_km": 98.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "RRU",
+          "arrival_minute": 1017,
+          "departure_minute": 1018,
+          "cumulative_distance_km": 105.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "BLNR",
+          "arrival_minute": 1028,
+          "departure_minute": 1029,
+          "cumulative_distance_km": 115.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "GWL",
+          "arrival_minute": 1045,
+          "departure_minute": 1050,
+          "cumulative_distance_km": 118.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "STLI",
+          "arrival_minute": 1059,
+          "departure_minute": 1060,
+          "cumulative_distance_km": 126.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "ARI",
+          "arrival_minute": 1080,
+          "departure_minute": 1081,
+          "cumulative_distance_km": 140.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "AEH",
+          "arrival_minute": 1091,
+          "departure_minute": 1092,
+          "cumulative_distance_km": 150.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "SMTL",
+          "arrival_minute": 1097,
+          "departure_minute": 1098,
+          "cumulative_distance_km": 155.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "DBA",
+          "arrival_minute": 1105,
+          "departure_minute": 1106,
+          "cumulative_distance_km": 160.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "KTRA",
+          "arrival_minute": 1113,
+          "departure_minute": 1114,
+          "cumulative_distance_km": 170.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "SOR",
+          "arrival_minute": 1125,
+          "departure_minute": 1126,
+          "cumulative_distance_km": 180.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "DAA",
+          "arrival_minute": 1139,
+          "departure_minute": 1140,
+          "cumulative_distance_km": 191.0
+        },
+        {
+          "sequence": 22,
+          "station_code": "KRQ",
+          "arrival_minute": 1157,
+          "departure_minute": 1158,
+          "cumulative_distance_km": 205.0
+        },
+        {
+          "sequence": 23,
+          "station_code": "VGLJ",
+          "arrival_minute": 1250,
+          "departure_minute": null,
+          "cumulative_distance_km": 216.0
+        }
+      ]
+    },
+    {
+      "code": "51832",
+      "name": "Agra Jhansi Passenger",
+      "service_type": "Passenger",
+      "full_origin_name": "Agra Cantt.",
+      "full_destination_name": "Jhansi Jn",
+      "origin_station_code": "AGC",
+      "destination_station_code": "VGLJ",
+      "scheduled_departure_minute": 380,
+      "scheduled_arrival_minute": 685,
+      "schedule_source": "https://github.com/datameet/railways",
+      "schedule_as_of": "2026-09-10",
+      "is_partial_route": false,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "AGC",
+          "arrival_minute": null,
+          "departure_minute": 380,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "BHA",
+          "arrival_minute": 392,
+          "departure_minute": 393,
+          "cumulative_distance_km": 11.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "JJ",
+          "arrival_minute": 406,
+          "departure_minute": 407,
+          "cumulative_distance_km": 26.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "MIA",
+          "arrival_minute": 420,
+          "departure_minute": 421,
+          "cumulative_distance_km": 41.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "DHO",
+          "arrival_minute": 432,
+          "departure_minute": 433,
+          "cumulative_distance_km": 54.0
+        },
+        {
+          "sequence": 5,
+          "station_code": "HET",
+          "arrival_minute": 447,
+          "departure_minute": 448,
+          "cumulative_distance_km": 65.0
+        },
+        {
+          "sequence": 6,
+          "station_code": "SIKD",
+          "arrival_minute": 455,
+          "departure_minute": 456,
+          "cumulative_distance_km": 70.0
+        },
+        {
+          "sequence": 7,
+          "station_code": "MRA",
+          "arrival_minute": 465,
+          "departure_minute": 466,
+          "cumulative_distance_km": 79.0
+        },
+        {
+          "sequence": 8,
+          "station_code": "SANK",
+          "arrival_minute": 476,
+          "departure_minute": 477,
+          "cumulative_distance_km": 89.0
+        },
+        {
+          "sequence": 9,
+          "station_code": "NUB",
+          "arrival_minute": 483,
+          "departure_minute": 484,
+          "cumulative_distance_km": 92.0
+        },
+        {
+          "sequence": 10,
+          "station_code": "BAO",
+          "arrival_minute": 491,
+          "departure_minute": 492,
+          "cumulative_distance_km": 98.0
+        },
+        {
+          "sequence": 11,
+          "station_code": "RRU",
+          "arrival_minute": 500,
+          "departure_minute": 501,
+          "cumulative_distance_km": 105.0
+        },
+        {
+          "sequence": 12,
+          "station_code": "BLNR",
+          "arrival_minute": 511,
+          "departure_minute": 512,
+          "cumulative_distance_km": 115.0
+        },
+        {
+          "sequence": 13,
+          "station_code": "GWL",
+          "arrival_minute": 530,
+          "departure_minute": 535,
+          "cumulative_distance_km": 118.0
+        },
+        {
+          "sequence": 14,
+          "station_code": "STLI",
+          "arrival_minute": 544,
+          "departure_minute": 545,
+          "cumulative_distance_km": 126.0
+        },
+        {
+          "sequence": 15,
+          "station_code": "ARI",
+          "arrival_minute": 564,
+          "departure_minute": 565,
+          "cumulative_distance_km": 140.0
+        },
+        {
+          "sequence": 16,
+          "station_code": "AEH",
+          "arrival_minute": 575,
+          "departure_minute": 576,
+          "cumulative_distance_km": 150.0
+        },
+        {
+          "sequence": 17,
+          "station_code": "SMTL",
+          "arrival_minute": 582,
+          "departure_minute": 583,
+          "cumulative_distance_km": 155.0
+        },
+        {
+          "sequence": 18,
+          "station_code": "DBA",
+          "arrival_minute": 590,
+          "departure_minute": 591,
+          "cumulative_distance_km": 160.0
+        },
+        {
+          "sequence": 19,
+          "station_code": "KTRA",
+          "arrival_minute": 601,
+          "departure_minute": 602,
+          "cumulative_distance_km": 170.0
+        },
+        {
+          "sequence": 20,
+          "station_code": "SOR",
+          "arrival_minute": 612,
+          "departure_minute": 613,
+          "cumulative_distance_km": 180.0
+        },
+        {
+          "sequence": 21,
+          "station_code": "DAA",
+          "arrival_minute": 628,
+          "departure_minute": 629,
+          "cumulative_distance_km": 191.0
+        },
+        {
+          "sequence": 22,
+          "station_code": "KRQ",
+          "arrival_minute": 641,
+          "departure_minute": 642,
+          "cumulative_distance_km": 205.0
+        },
+        {
+          "sequence": 23,
+          "station_code": "VGLJ",
+          "arrival_minute": 685,
+          "departure_minute": null,
+          "cumulative_distance_km": 216.0
+        }
+      ]
+    },
+    {
+      "code": "20171",
+      "name": "Rani Kamalapati–Hazrat Nizamuddin Vande Bharat Express",
+      "service_type": "Vande Bharat",
+      "full_origin_name": "Rani Kamalapati",
+      "full_destination_name": "Hazrat Nizamuddin",
+      "origin_station_code": "RKMP",
+      "destination_station_code": "NZM",
+      "scheduled_departure_minute": 340,
+      "scheduled_arrival_minute": 796,
+      "schedule_source": "https://www.confirmtkt.com/train-schedule/20171",
+      "schedule_as_of": "2026-12-11",
+      "is_partial_route": false,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "RKMP",
+          "arrival_minute": null,
+          "departure_minute": 340,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "VGLJ",
+          "arrival_minute": 519,
+          "departure_minute": 523,
+          "cumulative_distance_km": 297.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "GWL",
+          "arrival_minute": 581,
+          "departure_minute": 585,
+          "cumulative_distance_km": 395.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "AGC",
+          "arrival_minute": 661,
+          "departure_minute": 665,
+          "cumulative_distance_km": 513.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "NZM",
+          "arrival_minute": 796,
+          "departure_minute": null,
+          "cumulative_distance_km": 700.0
+        }
+      ]
+    },
+    {
+      "code": "20172",
+      "name": "Hazrat Nizamuddin–Rani Kamalapati Vande Bharat Express",
+      "service_type": "Vande Bharat",
+      "full_origin_name": "Hazrat Nizamuddin",
+      "full_destination_name": "Rani Kamalapati",
+      "origin_station_code": "NZM",
+      "destination_station_code": "RKMP",
+      "scheduled_departure_minute": 880,
+      "scheduled_arrival_minute": 1336,
+      "schedule_source": "https://www.confirmtkt.com/train-schedule/20172",
+      "schedule_as_of": "2026-12-11",
+      "is_partial_route": false,
+      "stops": [
+        {
+          "sequence": 0,
+          "station_code": "NZM",
+          "arrival_minute": null,
+          "departure_minute": 880,
+          "cumulative_distance_km": 0.0
+        },
+        {
+          "sequence": 1,
+          "station_code": "AGC",
+          "arrival_minute": 976,
+          "departure_minute": 980,
+          "cumulative_distance_km": 188.0
+        },
+        {
+          "sequence": 2,
+          "station_code": "GWL",
+          "arrival_minute": 1058,
+          "departure_minute": 1062,
+          "cumulative_distance_km": 306.0
+        },
+        {
+          "sequence": 3,
+          "station_code": "VGLJ",
+          "arrival_minute": 1136,
+          "departure_minute": 1140,
+          "cumulative_distance_km": 403.0
+        },
+        {
+          "sequence": 4,
+          "station_code": "RKMP",
+          "arrival_minute": 1336,
+          "departure_minute": null,
+          "cumulative_distance_km": 700.0
+        }
+      ]
+    }
+  ]
+}

@@ -2,10 +2,9 @@
 
 ## Allowed inputs
 
-- Synthetic schedules, stations, track segments, train events, inspection images, and labels created for this project.
-- Public datasets or images whose terms permit the planned use and redistribution (when redistribution is intended).
-
-For public inputs, keep a small provenance record with the source URL, publisher, license/terms, retrieval date, and any transformation. Follow the dataset's attribution and redistribution rules.
+- Synthetic schedules, station/segment model parameters, train events, inspection images, and labels created for this project.
+- A small, dated snapshot of public factual timetable fields with provenance in [data/README.md](../data/README.md). Do not present it as live status.
+- Public datasets or images only when their terms permit the planned use and redistribution. Record the source URL, publisher, license/terms, retrieval date, and transformations.
 
 ## Prohibited inputs
 
@@ -20,11 +19,16 @@ This project is independent of CRIS systems. Use no CRIS network, API, account, 
 
 ## Local handling
 
-- **.env** and local model weights are ignored by Git.
+- `.env` and local model weights are ignored by Git. Keep a random `AUTH_SECRET_KEY` in local `.env` only.
 - Keep large raw inputs and generated outputs outside the repository unless there is a clear license and reproducibility reason to include a small sample.
-- Prefer deterministic synthetic fixtures committed with the project.
-- Before publishing, inspect the staged files and Git history for accidental secrets or restricted data.
+- Before publishing, inspect staged files and Git history for accidental secrets or restricted data.
+
+## Account roles
+
+Passwords are stored as Argon2 hashes. Public signups are always viewers. Only an admin can change roles; the initial admin is created with the local bootstrap command. Viewers can inspect published schedule references and fixed demo runs. Admins can run custom, temporary what-if simulations and manage account roles; simulations do not edit the stored timetable. No role can control railway systems.
+
+The account model has two roles only: viewer and admin. When the two-role migration is applied, any earlier editor account is changed to viewer; an administrator can promote it later if appropriate.
 
 ## Safe interpretation
 
-The simulation is simplified and does not encode real-world signalling, dispatch rules, or validated safety constraints. Computer-vision output is an experimental observation only. The copilot is read-only and limited to controlled simulated data. No output should be presented as an operational recommendation.
+Published timetable values are a static snapshot and may become outdated. The project does not connect to live train status. Simulation speed/capacity settings are illustrative and do not encode real-world signalling, dispatch rules, or validated safety constraints. Computer-vision output is synthetic research output only. The copilot is read-only and limited to approved project facts and simulated results. No output should be presented as an operational recommendation.
