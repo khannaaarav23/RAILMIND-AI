@@ -29,6 +29,14 @@ def _read_snapshot(path: Path) -> dict[str, Any]:
         return json.load(source)
 
 
+def _snapshot_path(filename: str) -> Path:
+    """Find a bundled data file in the working tree or deployment directory."""
+    working_tree_path = Path.cwd() / "data" / filename
+    if working_tree_path.is_file():
+        return working_tree_path
+    return Path(__file__).resolve().parents[3] / "data" / filename
+
+
 def _seed_snapshot(
     session: Session,
     snapshot: dict[str, Any],
@@ -130,13 +138,13 @@ def _seed_snapshot(
 
 def seed_demo_data(session: Session) -> SeedSummary:
     """Seed the small, stable snapshot used by unit tests and fast demos."""
-    path = Path(__file__).resolve().parents[3] / "data" / "public_railway_snapshot.json"
+    path = _snapshot_path("public_railway_snapshot.json")
     return _seed_snapshot(session, _read_snapshot(path))
 
 
 def seed_national_catalog(session: Session) -> SeedSummary:
     """Seed the full downloaded CC0 source snapshot; keeps accounts unchanged."""
-    path = Path(__file__).resolve().parents[3] / "data" / "public_railway_national_snapshot.json.gz"
+    path = _snapshot_path("public_railway_national_snapshot.json.gz")
     snapshot = _read_snapshot(path)
     active_codes = set(snapshot["snapshot"].get("active_simulation_service_codes", []))
     return _seed_snapshot(session, snapshot, active_service_codes=active_codes)
