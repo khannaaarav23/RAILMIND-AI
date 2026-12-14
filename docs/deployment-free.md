@@ -31,7 +31,7 @@ This setup uses Render's free Docker web service and Neon's free PostgreSQL data
 
 ## Recover the configured administrator
 
-If the configured administrator account exists but has accidentally become a viewer, temporarily restore the three `BOOTSTRAP_ADMIN_*` values in Render and set `BOOTSTRAP_ADMIN_RECOVER=true`. Redeploy once. Startup promotes only the account matching `BOOTSTRAP_ADMIN_EMAIL`; it does not change other accounts or reset its password. Confirm the recovery message in the service logs, then immediately remove `BOOTSTRAP_ADMIN_RECOVER` and all three bootstrap variables and redeploy again. Do not leave recovery enabled. If startup reports that no configured account was found, verify the email value privately in Render before retrying; never share the admin password in chat.
+If the configured administrator account exists but has accidentally become a viewer, temporarily set `BOOTSTRAP_ADMIN_EMAIL` to that account's email and `BOOTSTRAP_ADMIN_RECOVER=true` in Render. Redeploy once. Startup promotes only the matching account; it does not change other accounts or reset its password. Confirm the recovery message in the service logs, then immediately remove `BOOTSTRAP_ADMIN_RECOVER` and `BOOTSTRAP_ADMIN_EMAIL` and redeploy again. Do not leave recovery enabled. If startup reports that no configured account was found, verify the email value privately in Render before retrying; never share the admin password in chat.
 
 ## Limits and data handling
 

@@ -17,6 +17,29 @@ def bootstrap_admin_from_environment() -> None:
     email = os.environ.get("BOOTSTRAP_ADMIN_EMAIL", "").strip().casefold()
     display_name = os.environ.get("BOOTSTRAP_ADMIN_NAME", "").strip()
     password = os.environ.get("BOOTSTRAP_ADMIN_PASSWORD", "")
+    recover_existing = os.environ.get("BOOTSTRAP_ADMIN_RECOVER", "").strip().casefold() in {
+        "1",
+        "true",
+        "yes",
+    }
+
+    if recover_existing:
+        if not email:
+            raise RuntimeError("Set BOOTSTRAP_ADMIN_EMAIL for the one-time admin recovery.")
+        with Session(get_engine()) as session:
+            user = session.scalar(select(User).where(User.email == email))
+            if user is None:
+                print(
+                    "Admin recovery found no account for the configured email; "
+                    "existing accounts were left unchanged."
+                )
+                return
+            if user.role != "admin":
+                user.role = "admin"
+                session.commit()
+                print("Promoted the configured bootstrap account to administrator for recovery.")
+        return
+
     configured = (bool(email), bool(display_name), bool(password))
     if not any(configured):
         return
@@ -24,28 +47,14 @@ def bootstrap_admin_from_environment() -> None:
         raise RuntimeError("Set all three BOOTSTRAP_ADMIN_* variables or remove all three.")
     if len(password) < 12:
         raise RuntimeError("BOOTSTRAP_ADMIN_PASSWORD must contain at least 12 characters.")
-    recover_existing = os.environ.get("BOOTSTRAP_ADMIN_RECOVER", "").strip().casefold() in {
-        "1",
-        "true",
-        "yes",
-    }
 
     with Session(get_engine()) as session:
         user = session.scalar(select(User).where(User.email == email))
         if user is not None:
-            if recover_existing and user.role != "admin":
-                user.role = "admin"
-                session.commit()
-                print("Promoted the configured bootstrap account to administrator for recovery.")
             return
 
         admin_id = session.scalar(select(User.id).where(User.role == "admin").limit(1))
         if admin_id is not None:
-            if recover_existing:
-                print(
-                    "Admin recovery found no account for the configured email; "
-                    "existing accounts were left unchanged."
-                )
             return
 
         user = User(
