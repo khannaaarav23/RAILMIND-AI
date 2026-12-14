@@ -13,7 +13,7 @@ from railmind_ai.persistence.models import Station, User
 
 
 def bootstrap_admin_from_environment() -> None:
-    """Create the first hosted admin when all one-time variables are present."""
+    """Create the first hosted admin or recover its role once when requested."""
     email = os.environ.get("BOOTSTRAP_ADMIN_EMAIL", "").strip().casefold()
     display_name = os.environ.get("BOOTSTRAP_ADMIN_NAME", "").strip()
     password = os.environ.get("BOOTSTRAP_ADMIN_PASSWORD", "")
@@ -24,23 +24,37 @@ def bootstrap_admin_from_environment() -> None:
         raise RuntimeError("Set all three BOOTSTRAP_ADMIN_* variables or remove all three.")
     if len(password) < 12:
         raise RuntimeError("BOOTSTRAP_ADMIN_PASSWORD must contain at least 12 characters.")
+    recover_existing = os.environ.get("BOOTSTRAP_ADMIN_RECOVER", "").strip().casefold() in {
+        "1",
+        "true",
+        "yes",
+    }
 
     with Session(get_engine()) as session:
-        admin_id = session.scalar(select(User.id).where(User.role == "admin").limit(1))
-        if admin_id is not None:
+        user = session.scalar(select(User).where(User.email == email))
+        if user is not None:
+            if recover_existing and user.role != "admin":
+                user.role = "admin"
+                session.commit()
+                print("Promoted the configured bootstrap account to administrator for recovery.")
             return
 
-        user = session.scalar(select(User).where(User.email == email))
-        if user is None:
-            user = User(
-                email=email,
-                display_name=display_name,
-                password_hash=hash_password(password),
-                role="admin",
-            )
-            session.add(user)
-        else:
-            user.role = "admin"
+        admin_id = session.scalar(select(User.id).where(User.role == "admin").limit(1))
+        if admin_id is not None:
+            if recover_existing:
+                print(
+                    "Admin recovery found no account for the configured email; "
+                    "existing accounts were left unchanged."
+                )
+            return
+
+        user = User(
+            email=email,
+            display_name=display_name,
+            password_hash=hash_password(password),
+            role="admin",
+        )
+        session.add(user)
         session.commit()
 
 

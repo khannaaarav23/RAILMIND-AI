@@ -29,6 +29,10 @@ This setup uses Render's free Docker web service and Neon's free PostgreSQL data
 5. Wait for Render's `/health` check to pass, then open the generated `https://railmind-ai.onrender.com` address. Sign in with the administrator credentials entered above.
 6. After the first successful admin sign-in, remove all three `BOOTSTRAP_ADMIN_*` variables from the Render service and redeploy. The admin account and catalogue remain in Neon.
 
+## Recover the configured administrator
+
+If the configured administrator account exists but has accidentally become a viewer, temporarily restore the three `BOOTSTRAP_ADMIN_*` values in Render and set `BOOTSTRAP_ADMIN_RECOVER=true`. Redeploy once. Startup promotes only the account matching `BOOTSTRAP_ADMIN_EMAIL`; it does not change other accounts or reset its password. Confirm the recovery message in the service logs, then immediately remove `BOOTSTRAP_ADMIN_RECOVER` and all three bootstrap variables and redeploy again. Do not leave recovery enabled. If startup reports that no configured account was found, verify the email value privately in Render before retrying; never share the admin password in chat.
+
 ## Limits and data handling
 
 The Render app is public, but signup accounts start as viewers. Use a unique admin password. The hosted database starts separately from local MySQL: its public catalogue is seeded on startup, but local accounts are not copied. This project has no live train status and is not an operational railway tool.
